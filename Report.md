@@ -2755,7 +2755,7 @@ Para evidenciar la ejecución de estos servicios, se presentan capturas de Scala
 
 Las evidencias presentadas permiten visualizar los avances alcanzados durante el Sprint 3 en los tres productos de BodeGo, así como identificar las funcionalidades implementadas y los aspectos que continuarán desarrollándose en los siguientes sprints.
 
-Video de demostración y ejecución del Sprint 3: [https://www.youtube.com/watch?v=gbl2YDa-Ydg](https://youtu.be/ilrk-bsslrc)
+Video de demostración y ejecución del Sprint 3: https://youtu.be/ilrk-bsslrc
 
 ---
 
@@ -3426,6 +3426,818 @@ También se avanzó en la integración de los servicios, la implementación de v
 
 ---
 
+## 5.2.4. Sprint 4
+
+**Sprint 4 – Consolidación de Monitoring, Reporting e IAM de BodeGo**
+
+Durante el Sprint 4, el equipo de BodeGo planificó continuar el desarrollo y la validación de los servicios REST del Backend del curso **Aplicaciones Web**, concentrando el trabajo en los bounded contexts **Monitoring, Reporting e Identity and Access Management (IAM)**. Esta etapa da continuidad a las funcionalidades de Inventory, Operations y Commercial abordadas en el Sprint 3, mediante el Backend desarrollado con **ASP.NET Core, C#, Entity Framework Core y MySQL**.
+
+Asimismo, se contempló la integración y verificación de los servicios con el Frontend Web de **Vue 3**, especialmente para la consulta de alertas, visualización de indicadores, autenticación y control de acceso. El objetivo fue consolidar las funcionalidades previstas, revisar las operaciones con datos de prueba y preparar las evidencias de la versión final del producto.
+
+#### 5.2.4.1. Sprint Planning 4
+
+El Sprint Planning permitió seleccionar las historias restantes del Product Backlog correspondientes al monitoreo de inventario, la consulta de mermas y reportes comerciales, así como la administración de identidades, usuarios y roles. Se incluyeron las **US33–US40 y US46–US50**, junto con las **TS10–TS15**, considerando la dependencia de estos módulos respecto a los datos y servicios implementados en sprints anteriores.
+
+El alcance planificado comprende **13 User Stories (47 SP)** y **6 Technical Stories (26 SP)**, para un total de **73 Story Points**.
+
+| **Sprint #** | **Sprint 4** |
+|---|---|
+| **Sprint Planning Background** | Se planifica completar y verificar los servicios REST del contexto Monitoring para consultar y filtrar alertas, detectar stock bajo y consultar alertas vinculadas a vencimientos; los recursos de Reporting para presentar un resumen de ventas, indicadores del Dashboard y productos más vendidos; y los servicios de IAM para inicio de sesión con JWT, consulta de identidad, registro y consulta de usuarios, y acceso protegido a roles. Se incluye la consulta de mermas registradas como funcionalidad de Operations. También se consideran la integración con las vistas existentes en Vue 3, las validaciones de autorización y la documentación con OpenAPI y Scalar. |
+| **Date** | 29-11-2026 |
+| **Time** | 3:00 PM |
+| **Location** | Discord |
+| **Prepared By** | Equipo de desarrollo BodeGo |
+| **Attendees (to planning meeting)** | Dany / Mateo / Jhorch / Johan / Diego |
+| **Sprint 3 Review Summary** | Durante el Sprint 3 se desarrollaron servicios REST para Inventory, Operations y Commercial, abarcando productos, categorías, lotes, existencias, movimientos, mermas, conteos físicos, compras y ventas. También se realizaron mejoras en la Landing Page y el Frontend Vue, se documentaron los servicios mediante OpenAPI y Scalar y se reunieron evidencias de los despliegues del Backend y Frontend en Render. El alcance planificado fue de 176 Story Points; la cantidad efectivamente terminada debe determinarse según el cierre y las verificaciones del Sprint Backlog 3. |
+| **Sprint 3 Retrospective Summary** | La revisión de los avances puso de manifiesto la necesidad de completar la comprobación extremo a extremo de las funcionalidades, verificar los flujos de autenticación y autorización, contrastar las alertas y reportes con datos consistentes, y mantener alineadas las evidencias, el código y la documentación. Estas necesidades orientan la planificación del último sprint. |
+| **Sprint Goal & User Stories** | **Monitoring:** US33–US36. **Operations:** US37. **Reporting:** US38–US40. **IAM:** US46–US50. **Technical Stories:** TS10–TS15. |
+| **Sprint 4 Goal** | Consolidar y verificar las funcionalidades finales de BodeGo mediante servicios REST para monitoreo, reportes e identidad y acceso. Permitir la consulta y filtrado de alertas, la revisión de vencimientos y mermas, el análisis de ventas y productos más vendidos, la autenticación de usuarios y la protección de acciones según roles. Comprobar la interacción con el Frontend Vue, documentar contratos y respuestas mediante Scalar, y preparar las evidencias de ejecución, colaboración y despliegue correspondientes a la entrega final. |
+| **Sprint 4 Velocity** | **73 Story Points planificados.** La velocidad real se determinará a partir de las historias verificadas como terminadas al cierre del sprint. |
+| **Sum of Story Points** | **73 Story Points:** 47 SP de User Stories y 26 SP de Technical Stories. |
+
+---
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+Durante el Sprint 4, el equipo de BodeGo organizó las responsabilidades para consolidar las funcionalidades finales del proyecto de **Aplicaciones Web**, con énfasis en los bounded contexts **Monitoring, Reporting e Identity and Access Management (IAM)**. También se incluyó la consulta del historial de mermas del contexto **Operations**, así como la integración y verificación de estas funcionalidades con el Frontend Web desarrollado en **Vue 3**.
+
+La distribución de trabajo consideró las **User Stories US33–US40 y US46–US50** y las **Technical Stories TS10–TS15**, correspondientes a **13 User Stories y 6 Technical Stories (73 Story Points planificados)**. En el Backend, desarrollado con **ASP.NET Core y C#**, se contemplaron actividades de consulta y filtrado de alertas, evaluación de stock bajo y vencimientos, consulta de mermas, reportes e indicadores comerciales, autenticación mediante JWT y gestión protegida de usuarios y roles.
+
+En el Frontend Web se contempló la comprobación de las pantallas existentes de alertas, reportes, Dashboard y acceso al sistema, sin planificar nuevas mejoras de la Landing Page ni cambios adicionales generales del Frontend. También se consideraron la revisión de los contratos REST mediante **OpenAPI y Scalar**, las pruebas de autorización e integración y la preparación de evidencias para la entrega final.
+
+La siguiente matriz presenta una propuesta de distribución de líderes y colaboradores, basada en las responsabilidades del Sprint 3 y en el alcance planificado para el Sprint 4.
+
+| **Team Member (Last Name, First Name)** | **GitHub Username** | **Monitoring: Alerts, Stock & Expiration** | **Operations: Wastes History** | **Reporting: Sales, Dashboard & Top Products** | **IAM: Authentication, Users & Roles** | **Frontend Vue: Integration & User Experience** | **API Documentation, Testing & Deployment** |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Chavez Sandoval, Dany Yohel | Danysss-cmd | C | C | C | C | C | L |
+| Caldas Bravo, Mateo | Ethan.Matt | C | – | L | – | C | C |
+| Blanco Medina, Jhorch Jhoseff | Bleim-154 | C | C | C | L | C | C |
+| Saravia Hiso, Johan Álvaro | yowuan | L | L | C | – | C | C |
+| Rojas Huaranga, Diego Rances | Diego27-16 | C | C | C | C | L | C |
+
+---
+
+#### 5.2.4.3. Sprint Backlog 4
+
+Durante el Sprint 4, el equipo de BodeGo planificó la consolidación de los servicios REST del Backend de **Aplicaciones Web**, con énfasis en **Monitoring, Reporting e IAM**, y la consulta de mermas del contexto **Operations**. Se consideran también la comprobación de las pantallas existentes de **Vue 3**, la protección de recursos mediante autorización y las pruebas de integración y documentación con **OpenAPI y Scalar**.
+
+El Sprint Backlog comprende **13 User Stories (US33–US40 y US46–US50)** y **6 Technical Stories (TS10–TS15)**, con **73 Story Points planificados** (47 SP de US y 26 SP de TS). Las historias de usuario se presentan primero y las historias técnicas al final. Cada historia tiene tareas propias e identificadores consecutivos desde **TSK160 hasta TSK223**, sin repetir tareas del Sprint 3.
+
+![Evidencia Sprint Backlog N4](recursos/imagenes/sprintbacklogN4OP.jpg)
+
+**Enlace al tablero de Aplicaciones Web:** [Agregar enlace del Sprint Backlog 4]
+
+---
+
+| **User Story ID** | **Story Title** | **Task ID** | **Task Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|---|---|---|---|---|---:|---|---|
+| US33 | Filtrado de alertas por tipo y estado | TSK160 | Implement alert filters in Vue | Implementar filtros por tipo, estado y búsqueda de producto en la pantalla de alertas. | 4 | Diego | Done |
+| US33 | Filtrado de alertas por tipo y estado | TSK161 | Validate filtered alert results | Revisar que las combinaciones de tipo, estado y producto muestren únicamente alertas coincidentes. | 3 | Johan | To Review |
+| US33 | Filtrado de alertas por tipo y estado | TSK162 | Handle empty filtered alert lists | Verificar mensajes y reinicio de filtros cuando no se encuentran alertas. | 2 | Diego | To Review |
+| US33 | Filtrado de alertas por tipo y estado | TSK163 | Test alert filtering combinations | Probar alertas de distintos tipos, estados y productos, incluyendo resultados vacíos. | 3 | Dany | To Do |
+| US34 | Generación automática de alertas por stock bajo | TSK164 | Implement low stock evaluation rule | Implementar la condición de stock bajo según las existencias y el mínimo configurado. | 5 | Johan | Done |
+| US34 | Generación automática de alertas por stock bajo | TSK165 | Expose alert evaluation operation | Implementar la evaluación bajo demanda mediante `POST /api/v1/alerts/evaluations`. | 4 | Johan | Done |
+| US34 | Generación automática de alertas por stock bajo | TSK166 | Implement automatic alert evaluation trigger | Implementar la ejecución automática de reglas de alertas sin depender de una solicitud manual. | 5 | Johan | To Review |
+| US34 | Generación automática de alertas por stock bajo | TSK167 | Test thresholds, persistence and duplicate alerts | Validar umbrales, persistencia y ausencia de alertas duplicadas. | 4 | Dany | To Review |
+| US35 | Consulta de alertas registradas | TSK168 | Implement alerts listing endpoint | Exponer `GET /api/v1/alerts` para recuperar las alertas registradas. | 3 | Johan | Done |
+| US35 | Consulta de alertas registradas | TSK169 | Implement alert detail endpoint | Exponer `GET /api/v1/alerts/{id}` para consultar una alerta por identificador. | 3 | Johan | Done |
+| US35 | Consulta de alertas registradas | TSK170 | Review missing and invalid alert identifiers | Revisar la respuesta ante una alerta inexistente o un identificador inválido. | 3 | Johan | Done |
+| US35 | Consulta de alertas registradas | TSK171 | Test persisted alerts and empty results | Probar consultas con alertas registradas, listados vacíos y accesos autorizados. | 3 | Dany | Done |
+| US36 | Seguimiento de alertas de vencimiento | TSK172 | Support lot expiration alert evaluation | Revisar las reglas de vencimiento y su relación con los lotes de inventario. | 4 | Johan | Done |
+| US36 | Seguimiento de alertas de vencimiento | TSK173 | Expose expiration alert information | Comprobar que las alertas incluyan producto, lote, tipo, estado y mensaje. | 3 | Johan | Done |
+| US36 | Seguimiento de alertas de vencimiento | TSK174 | Present expiration alerts in Vue | Permitir identificar alertas de vencimiento mediante los filtros existentes del Frontend. | 3 | Diego | Done |
+| US36 | Seguimiento de alertas de vencimiento | TSK175 | Test expiring, expired and empty scenarios | Validar vencimientos, estados pendientes y ausencia de alertas. | 3 | Dany | To Review |
+| US37 | Consulta de mermas registradas | TSK176 | Expose waste history REST query | Utilizar `GET /api/v1/wastes` para consultar las mermas registradas. | 3 | Johan | Done |
+| US37 | Consulta de mermas registradas | TSK177 | Map waste quantity and reason fields | Comprobar que las mermas conserven cantidades, motivos y referencias correspondientes. | 3 | Johan | Done |
+| US37 | Consulta de mermas registradas | TSK178 | Display waste history in existing Vue view | Presentar las mermas registradas en la vista correspondiente del Frontend. | 3 | Diego | Done |
+| US37 | Consulta de mermas registradas | TSK179 | Test waste history and access restrictions | Probar historial vacío, registros existentes y autorización de consulta. | 3 | Dany | To Review |
+| US38 | Consulta del resumen de ventas | TSK180 | Implement sales summary endpoint | Exponer `GET /api/v1/reports/sales-summary` para consultar indicadores de ventas confirmadas. | 4 | Mateo | Done |
+| US38 | Consulta del resumen de ventas | TSK181 | Validate confirmed sales date aggregation | Revisar el cálculo de cantidades e importes mediante los filtros de fechas. | 4 | Mateo | To Review |
+| US38 | Consulta del resumen de ventas | TSK182 | Display sales summary in Vue Reports | Mostrar los indicadores comerciales en la pantalla Reportes del Frontend. | 3 | Diego | Done |
+| US38 | Consulta del resumen de ventas | TSK183 | Test empty periods and date validation | Validar períodos sin ventas y solicitudes con fechas incorrectas. | 3 | Dany | To Review |
+| US39 | Dashboard con indicadores de actividad comercial | TSK184 | Implement dashboard reporting resource | Implementar `GET /api/v1/reports/dashboard` para consultar indicadores del negocio. | 5 | Mateo | Done |
+| US39 | Dashboard con indicadores de actividad comercial | TSK185 | Protect financial indicators by user role | Aplicar restricciones para mostrar indicadores financieros según el rol autorizado. | 4 | Mateo | Done |
+| US39 | Dashboard con indicadores de actividad comercial | TSK186 | Review existing Vue Dashboard integration | Revisar la correspondencia entre los indicadores visualizados y los servicios REST disponibles. | 4 | Diego | To Review |
+| US39 | Dashboard con indicadores de actividad comercial | TSK187 | Test dashboard indicators and no activity | Probar indicadores con distintas operaciones, roles y ausencia de actividad. | 4 | Dany | Done |
+| US40 | Consulta de productos más vendidos | TSK188 | Implement top products REST ranking | Implementar `GET /api/v1/reports/top-products` para consultar el ranking de productos. | 4 | Mateo | Done |
+| US40 | Consulta de productos más vendidos | TSK189 | Review ranking sort and limit handling | Revisar el orden por unidades vendidas y las restricciones de los filtros. | 4 | Mateo | To Review |
+| US40 | Consulta de productos más vendidos | TSK190 | Display product ranking in Vue Reports | Mostrar los productos más vendidos y sus cantidades en el Frontend. | 3 | Diego | Done |
+| US40 | Consulta de productos más vendidos | TSK191 | Test ranking limits and empty results | Probar límites incorrectos, períodos sin ventas y resultados ordenados. | 3 | Dany | Done |
+| US46 | Registro de usuarios del sistema | TSK192 | Implement protected user creation endpoint | Implementar `POST /api/v1/users` para registrar usuarios autorizados. | 4 | Jhorch | Done |
+| US46 | Registro de usuarios del sistema | TSK193 | Review user creation constraints and hashing | Revisar validaciones, correo único, rol y protección de contraseñas. | 4 | Jhorch | To Review |
+| US46 | Registro de usuarios del sistema | TSK194 | Integrate user registration in production Vue | Integrar el registro de usuarios con la API en el Frontend publicado. | 4 | Diego | Done |
+| US46 | Registro de usuarios del sistema | TSK195 | Test authorized and rejected user registrations | Probar registro válido, duplicados, roles inválidos y accesos no autorizados. | 4 | Dany | Done |
+| US47 | Consulta de roles y permisos | TSK196 | Implement protected roles REST queries | Exponer `GET /api/v1/roles` y `GET /api/v1/roles/{id}`. | 4 | Jhorch | Done |
+| US47 | Consulta de roles y permisos | TSK197 | Review administrator permission policies | Revisar las políticas que restringen las consultas administrativas según el rol. | 3 | Jhorch | Done |
+| US47 | Consulta de roles y permisos | TSK198 | Review roles visibility in Vue production | Comprobar la presentación de roles y permisos en la aplicación publicada. | 3 | Diego | To Review |
+| US47 | Consulta de roles y permisos | TSK199 | Test roles contracts and forbidden access | Validar consultas permitidas, roles inexistentes y restricciones de acceso. | 3 | Dany | To Review |
+| US48 | Inicio de sesión con credenciales | TSK200 | Implement JWT login REST operation | Implementar `POST /api/v1/auth/login` para autenticar usuarios mediante JWT. | 5 | Jhorch | Done |
+| US48 | Inicio de sesión con credenciales | TSK201 | Review invalid credentials and login rate limiting | Revisar el rechazo de credenciales inválidas y los controles de solicitudes repetidas. | 4 | Jhorch | To Review |
+| US48 | Inicio de sesión con credenciales | TSK202 | Connect Vue login to real authentication API | Integrar el formulario de inicio de sesión Vue con el servicio REST de autenticación. | 4 | Diego | Done |
+| US48 | Inicio de sesión con credenciales | TSK203 | Test login errors and redirect behavior | Probar inicio de sesión, errores, tokens y redirecciones protegidas. | 4 | Dany | Done |
+| US49 | Consulta del usuario autenticado | TSK204 | Implement authenticated identity endpoint | Implementar `GET /api/v1/auth/me` para recuperar la identidad autenticada. | 4 | Jhorch | Done |
+| US49 | Consulta del usuario autenticado | TSK205 | Include user identifier and role in response | Comprobar la presencia de información de identidad y rol en el contrato de respuesta. | 3 | Jhorch | Done |
+| US49 | Consulta del usuario autenticado | TSK206 | Integrate current user into Vue session | Recuperar la identidad desde la API y comprobar el estado de sesión en Vue. | 3 | Diego | Done |
+| US49 | Consulta del usuario autenticado | TSK207 | Test expired tokens and mismatched permissions | Validar tokens vencidos, credenciales ausentes y acceso con permisos insuficientes. | 3 | Dany | Done |
+| US50 | Cierre de sesión del Frontend | TSK208 | Implement frontend logout session reset | Eliminar la información de autenticación de la sesión activa al cerrar sesión. | 3 | Diego | Done |
+| US50 | Cierre de sesión del Frontend | TSK209 | Protect private routes after logout | Restringir las rutas protegidas cuando el usuario deja de estar autenticado. | 3 | Diego | Done |
+| US50 | Cierre de sesión del Frontend | TSK210 | Review stale data cleanup and expiry flow | Comprobar la limpieza de información y el comportamiento de sesiones vencidas. | 3 | Diego | To Review |
+| US50 | Cierre de sesión del Frontend | TSK211 | Test logout and protected navigation | Probar cierre de sesión, navegación posterior y acceso a vistas restringidas. | 3 | Dany | To Do |
+| TS10 | Consulta REST de alertas del inventario | TSK212 | Review Monitoring alerts OpenAPI contract | Documentar los endpoints de alertas, sus parámetros, esquemas y respuestas HTTP. | 4 | Johan | To Review |
+| TS10 | Consulta REST de alertas del inventario | TSK213 | Execute alerts REST contract checks | Validar consultas de alertas, respuestas vacías y restricciones de acceso. | 4 | Dany | Done |
+| TS11 | Consulta REST de resumen de ventas | TSK214 | Review sales summary REST contract | Documentar el resumen de ventas, los filtros de fecha y las respuestas del servicio. | 4 | Mateo | To Review |
+| TS11 | Consulta REST de resumen de ventas | TSK215 | Execute summary filters and total tests | Validar totales, fechas incorrectas y períodos sin ventas confirmadas. | 4 | Dany | To Review |
+| TS12 | Consulta REST de productos más vendidos | TSK216 | Review top products REST contract | Documentar la consulta del ranking, los filtros y el parámetro de límite. | 4 | Mateo | To Review |
+| TS12 | Consulta REST de productos más vendidos | TSK217 | Execute ranking endpoint contract tests | Validar orden, límites y respuestas del ranking en diferentes escenarios. | 4 | Dany | Done |
+| TS13 | Autenticación JWT y consulta de identidad | TSK218 | Review JWT authentication REST contracts | Revisar los contratos de inicio de sesión, consulta de identidad y autenticación JWT. | 5 | Jhorch | Done |
+| TS13 | Autenticación JWT y consulta de identidad | TSK219 | Execute authentication and token checks | Probar credenciales, tokens, vencimiento y restricciones de autenticación. | 5 | Dany | To Review |
+| TS14 | Gestión REST de usuarios | TSK220 | Review administrator users REST contracts | Documentar los endpoints de usuarios y los permisos administrativos correspondientes. | 4 | Jhorch | To Review |
+| TS14 | Gestión REST de usuarios | TSK221 | Execute protected user resource tests | Validar creación, consulta, duplicados y restricciones de usuarios. | 5 | Dany | To Review |
+| TS15 | Consulta REST de roles y protección administrativa | TSK222 | Review roles REST queries and policies | Documentar los servicios de roles y las políticas de autorización administrativa. | 4 | Jhorch | To Review |
+| TS15 | Consulta REST de roles y protección administrativa | TSK223 | Execute role authorization contract checks | Probar el acceso autorizado, denegación de permisos y respuestas de los servicios de roles. | 4 | Dany | To Review |
+
+---
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante el Sprint 4 se continuó con el desarrollo y consolidación de los servicios REST del **Backend de BodeGo — Aplicaciones Web**, implementado con **ASP.NET Core y C#**. Las contribuciones más recientes se concentraron en los bounded contexts **Monitoring y Reporting**, el fortalecimiento de las restricciones de seguridad de la API y la configuración de la documentación interactiva mediante **OpenAPI y Scalar**.
+
+Debido a que durante este sprint no se realizaron nuevos cambios en el Frontend Web desarrollado con Vue 3, las evidencias de desarrollo de este apartado corresponden únicamente al repositorio del **Backend**. Para registrar las contribuciones se tomó como referencia el historial de GitHub de la rama `develop`, conservando los identificadores y mensajes originales de cada commit.
+
+**Evidencias de desarrollo del Backend**
+
+En la siguiente tabla se presentan los **10 commits más recientes de Danysss-cmd**, ordenados desde el más reciente, seguidos de tres contribuciones de otros integrantes que también figuran en el historial del repositorio. La columna *Commit Message Body* contiene una descripción breve del propósito de cada cambio, elaborada a partir de su mensaje, ya que las capturas de GitHub no muestran el cuerpo original de los commits.
+
+| **Repository** | **Branch** | **Commit ID** | **Commit Message** | **Commit Message Body** | **Committed on** |
+|---|---|---|---|---|---|
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `f6edace` | Merge pull request #20 from SirEthan04/feature/documentacion-scalar | Integración de los cambios realizados para la documentación y configuración de Scalar. | 01/12/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `be9c8b7` | docs(documentacion): actualizar guia de evaluacion y seguridad | Actualización de la guía de evaluación y seguridad de la API. | 01/12/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `93ff499` | feat(documentacion): redirigir inicio a Scalar cuando este habilitado | Incorporación de la redirección de inicio a Scalar cuando la documentación se encuentre habilitada. | 01/12/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `11916e8` | feat(documentacion): habilitar Scalar mediante configuracion explicita | Configuración explícita para habilitar Scalar en el Backend. | 01/12/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `501e7ff` | Merge pull request #19 from SirEthan04/feature/reportes-analiticos | Integración de las modificaciones de la rama de reportes analíticos. | 01/12/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `8d5055f` | docs(reporting): documentar reportes y verificaciones | Documentación de los reportes y las verificaciones del contexto Reporting. | 30/11/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `fe059f8` | perf(reporting): optimizar consultas y agregaciones | Optimización de consultas y agregaciones utilizadas para generar reportes. | 30/11/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `3bf6e1a` | fix(reporting): reforzar validaciones y seguridad | Refuerzo de validaciones y medidas de seguridad en los servicios de Reporting. | 30/11/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `9b98229` | feat(reporting): consultar discrepancias de inventario | Incorporación de consultas de discrepancias de inventario para su análisis. | 30/11/2026 |
+| Danysss-cmd/Proxy_Web_App_Back-end | develop | `8df1b75` | feat(reporting): identificar productos de baja rotacion | Implementación de consultas para identificar productos con baja rotación. | 30/11/2026 |
+| Bleim-154/Proxy_Web_App_Back-end | develop | `6f782dc` | Agregar pruebas y documentacion de Operations | Incorporación de pruebas y documentación relacionadas con Operations. | 09/11/2026 |
+| yowuan/Proxy_Web_App_Back-end | develop | `76454da` | Implementar endpoints basicos de compras y ventas | Implementación de los endpoints iniciales del contexto Commercial para compras y ventas. | 09/11/2026 |
+| SirEthan04/Proxy_Web_App_Back-end | develop | `f84d25e` | Merge pull request #4 from SirEthan04/feature/inventory | Integración de la rama de desarrollo de Inventory al repositorio principal. | 09/11/2026 |
+
+**EVIDENCIA:**
+
+![Historial de commits del Backend de BodeGo](recursos/imagenes/backcommits4AW.jpg)
+
+---
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+---
+
+Durante el Sprint 4 se continuó con el desarrollo y consolidación de los servicios REST del **Backend de BodeGo — Aplicaciones Web**, implementado con **ASP.NET Core y C#**, utilizando **Entity Framework Core y MySQL** para la persistencia de datos. El trabajo se concentró en los bounded contexts **Monitoring, Reporting e Identity and Access Management (IAM)**, además de la revisión de consultas del contexto **Operations**.
+
+En esta etapa se priorizaron los servicios para consultar y evaluar alertas de inventario, obtener indicadores y reportes comerciales, autenticar usuarios mediante JWT y controlar el acceso a los recursos administrativos. A continuación, se presentan las evidencias propuestas de ejecución a través de **Scalar**, incluyendo las operaciones HTTP y sus respuestas con datos de prueba.
+
+**Evidencias del Backend**
+
+**Monitoring — Consulta de alertas de inventario**
+
+![Consulta de alertas en Scalar](recursos/imagenes/scalarAlertas4AW.jpg)
+
+*Evidencia del endpoint `GET /api/v1/alerts`, que permite consultar las alertas registradas.*
+
+**Monitoring — Evaluación de alertas por existencias y vencimiento**
+
+![Evaluación de alertas en Scalar](recursos/imagenes/scalarEvaluacionAlertas4AW.jpg)
+
+*Evidencia del endpoint `POST /api/v1/alerts/evaluations`, que permite ejecutar bajo demanda la evaluación de condiciones de inventario.*
+
+**Monitoring — Consulta del detalle de una alerta**
+
+![Detalle de alerta en Scalar](recursos/imagenes/scalarDetalleAlerta4AW.jpg)
+
+*Evidencia del endpoint `GET /api/v1/alerts/{id}`, utilizado para consultar los datos de una alerta mediante su identificador.*
+
+**Operations — Consulta del historial de mermas**
+
+![Historial de mermas en Scalar](recursos/imagenes/scalarMermas4AW.jpg)
+
+*Evidencia del endpoint `GET /api/v1/wastes`, que permite consultar las pérdidas de inventario registradas y sus motivos.*
+
+**Reporting — Consulta del resumen de ventas**
+
+![Resumen de ventas en Scalar](recursos/imagenes/scalarResumenVentas4AW.jpg)
+
+*Evidencia del endpoint `GET /api/v1/reports/sales-summary`, utilizado para obtener indicadores de ventas confirmadas y sus importes.*
+
+**Reporting — Consulta de productos más vendidos**
+
+![Productos más vendidos en Scalar](recursos/imagenes/scalarTopProductos4AW.jpg)
+
+*Evidencia del endpoint `GET /api/v1/reports/top-products`, empleado para consultar el ranking de productos más vendidos según el período establecido.*
+
+**Reporting — Consulta de indicadores del Dashboard**
+
+![Indicadores del Dashboard en Scalar](recursos/imagenes/scalarDashboard4AW.jpg)
+
+*Evidencia del endpoint `GET /api/v1/reports/dashboard`, que permite obtener indicadores del negocio según los permisos del usuario.*
+
+**IAM — Autenticación de usuarios**
+
+![Autenticación de usuarios en Scalar](recursos/imagenes/scalarLogin4AW.jpg)
+
+*Evidencia del endpoint `POST /api/v1/auth/login`, utilizado para autenticar usuarios mediante sus credenciales.*
+
+**IAM — Consulta de identidad autenticada**
+
+![Identidad autenticada en Scalar](recursos/imagenes/scalarMe4AW.jpg)
+
+*Evidencia del endpoint `GET /api/v1/auth/me`, que permite recuperar la información del usuario autenticado.*
+
+**IAM — Gestión protegida de usuarios y roles**
+
+![Consulta de usuarios y roles en Scalar](recursos/imagenes/scalarUsuariosRoles4AW.jpg)
+
+*Evidencia de los endpoints `GET /api/v1/users` y `GET /api/v1/roles`, utilizados para consultar información administrativa de acuerdo con las políticas de autorización.*
+
+---
+
+**Video demostrativo de los servicios REST**
+
+**URL:** [Agregar enlace del video de ejecución del Backend en Scalar]
+
+Las evidencias presentadas permiten visualizar los avances alcanzados durante el Sprint 4 en los servicios REST del Backend de BodeGo, especialmente en las funcionalidades de monitoreo, reportes comerciales y gestión de identidad.
+
+---
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4 se avanzó en la documentación técnica de los servicios REST de BodeGo, desarrollados mediante **ASP.NET Core y C#**, con **Entity Framework Core** y **MySQL** para la persistencia. La especificación se genera con **OpenAPI** y se visualiza mediante **Scalar**, donde es posible revisar métodos HTTP, parámetros, cuerpos de solicitud, esquemas de respuesta y códigos de estado.
+
+La documentación se organiza según las **Technical Stories TS10–TS15** del Sprint 4. Estas historias describen los contratos de **Monitoring, Reporting e IAM**. La consulta del historial de mermas se identifica con la **US37**, que reutiliza recursos de Operations desarrollados previamente. También se incluyen las rutas complementarias que aparecen en el Backend final, sin atribuir su desarrollo a nuevas historias no contempladas en el Product Backlog.
+
+Los ejemplos JSON que siguen son **ilustrativos y están basados en los DTO y controladores del Backend final**. Los identificadores, correos, importes y fechas son ficticios y cada ejemplo debe entenderse de manera independiente. No sustituyen las capturas de solicitudes reales de Scalar del apartado **5.2.4.5**.
+
+---
+
+**Información general y acceso a la documentación**
+
+| Elemento | Especificación |
+|---|---|
+| Repositorio del Backend | [SirEthan04/Proxy_Web_App_Back-end](https://github.com/SirEthan04/Proxy_Web_App_Back-end) |
+| Rama revisada | `develop` |
+| API desplegada | `https://bodego-api-2puc.onrender.com` |
+| Base de las rutas de negocio | `/api/v1` |
+| Documento OpenAPI | `GET /openapi/v1.json` |
+| Interfaz Scalar | `/scalar/v1` |
+| Formato principal | `application/json` |
+| Identificadores | `GUID` para alertas y usuarios; `int` para roles |
+| Autenticación | `Authorization: Bearer <token>` |
+
+**Disponibilidad de la documentación:** el Backend final habilita OpenAPI y Scalar en `Development` o cuando la configuración **`ApiDocumentation:Enabled`** está activada. Por tanto, debe verificarse su disponibilidad en la instancia desplegada.
+
+**Parámetros de uso común:** `{id}` corresponde al identificador incluido en la URL. Los parámetros `from` y `to` delimitan períodos de consulta en formato `yyyy-MM-dd` cuando el servicio los admite. Las solicitudes con cuerpo JSON utilizan `Content-Type: application/json`. Las operaciones protegidas requieren autenticación JWT y los permisos correspondientes.
+
+---
+
+**Servicios REST documentados en OpenAPI y Scalar**
+
+| **Technical Story** | **Módulo** | **Método HTTP** | **Endpoint** | **Parámetros / solicitud** | **Respuesta esperada** |
+|---|---|---|---|---|---|
+| TS10 | Alertas — Monitoring | GET | `/api/v1/alerts` | Sin body; JWT de Administrador o Empleado. | `200 OK`: listado de alertas, con estado, tipo y datos de origen. |
+| TS10 | Detalle de alerta — Monitoring | GET | `/api/v1/alerts/{id}` | `id` (GUID); JWT autorizado. | `200 OK`: alerta; `400` GUID incorrecto; `404` inexistente. |
+| TS10 | Evaluación — Monitoring | POST | `/api/v1/alerts/evaluations` | JWT Administrador; cabecera `Idempotency-Key` y JSON `reason`. | `200 OK`: resultado de evaluación; `400` datos inválidos; `409` conflicto. |
+| TS10 | Atención de alertas — Monitoring | PATCH | `/api/v1/alerts/{id}/attention` | `id` (GUID); sin body; JWT autorizado. | `200 OK`: alerta atendida; `404` no encontrada; `409` conflicto. |
+| TS10 | Reglas de alertas — Monitoring | GET | `/api/v1/alert-rules` | Sin body; JWT Administrador. | `200 OK`: configuración y versión de las reglas. |
+| TS10 | Reglas de alertas — Monitoring | PUT | `/api/v1/alert-rules` | JSON: `advanceDays`, activadores booleanos, `expectedVersion`. | `200 OK`: reglas actualizadas; `400` o `409`. |
+| US37 | Historial de mermas — Operations | GET | `/api/v1/wastes` | Sin body; JWT Operations. | `200 OK`: listado de mermas; `[]` si no existen registros. |
+| US37 | Detalle de merma — Operations | GET | `/api/v1/wastes/{id}` | `id` (GUID); JWT Operations. | `200 OK`: merma; `400` o `404`. |
+| US37 | Registro de merma — Operations | POST | `/api/v1/wastes` | JSON: `productId`, `lotId` opcional, `quantity`, `reason`. | `201 Created`: merma registrada; `400`, `403` o `409`. |
+| TS11 | Resumen de ventas — Reporting | GET | `/api/v1/reports/sales-summary` | Query opcional: `from`, `to`; JWT Administrador. | `200 OK`: `salesCount`, `totalAmount`; `400` filtros inválidos. |
+| TS12 | Productos más vendidos — Reporting | GET | `/api/v1/reports/top-products` | Query opcional: `from`, `to`, `limit`; JWT Administrador. | `200 OK`: lista con `productId`, `productName`, `quantitySold`. |
+| TS11 | Dashboard — Reporting | GET | `/api/v1/reports/dashboard` | Query opcional: `from`, `to`; JWT autorizado. | `200 OK`: indicadores operativos y financieros según el rol. |
+| TS11 | Resumen de compras — Reporting | GET | `/api/v1/reports/purchases-summary` | Query opcional: `from`, `to`; JWT Administrador. | `200 OK`: número e importe bruto de compras confirmadas. |
+| TS11 | Resumen de mermas — Reporting | GET | `/api/v1/reports/wastes-summary` | Query opcional: `from`, `to`, `limit`. | `200 OK`: indicadores de mermas y unidades perdidas. |
+| TS11 | Antigüedad del inventario — Reporting | GET | `/api/v1/reports/inventory-aging` | Query opcional: `limit`; JWT Administrador. | `200 OK`: antigüedad de las existencias por lote. |
+| TS11 | Lotes próximos a vencer — Reporting | GET | `/api/v1/reports/expiring-lots` | Query opcional: `days` (0–365), `limit`. | `200 OK`: lotes próximos a vencer. |
+| TS12 | Baja rotación — Reporting | GET | `/api/v1/reports/slow-moving-products` | Query opcional: `from`, `to`, `maxSoldUnits`, `limit`. | `200 OK`: productos con baja rotación. |
+| TS11 | Discrepancias — Reporting | GET | `/api/v1/reports/inventory-discrepancies` | Query opcional: `from`, `to`, `reconciled`, `limit`. | `200 OK`: discrepancias registradas de inventario. |
+| TS13 | Inicio de sesión — IAM | POST | `/api/v1/auth/login` | JSON: `email`, `password`; sin JWT previo. | `200 OK`: `accessToken`, `tokenType`, `expiresAt`, `user`; `401` o `429`. |
+| TS13 | Sesión actual — IAM | GET | `/api/v1/auth/me` | JWT obligatorio; sin body. | `200 OK`: usuario autenticado; `401` si no existe sesión válida. |
+| TS14 | Usuarios — IAM | POST | `/api/v1/users` | JSON: `name`, `email`, `password`, `roleId`; JWT Administrador. | `201 Created`: usuario creado; `400`, `403` o `409`. |
+| TS14 | Usuarios — IAM | GET | `/api/v1/users` | JWT Administrador. | `200 OK`: lista de usuarios registrados. |
+| TS14 | Detalle de usuario — IAM | GET | `/api/v1/users/{id}` | `id` (GUID); JWT Administrador. | `200 OK`: usuario; `400` o `404`. |
+| TS15 | Roles — IAM | GET | `/api/v1/roles` | JWT Administrador. | `200 OK`: roles disponibles. |
+| TS15 | Detalle de rol — IAM | GET | `/api/v1/roles/{id}` | `id` (entero positivo); JWT Administrador. | `200 OK`: rol; `400` o `404`. |
+
+**Total:** 25 operaciones HTTP de Monitoring, Reporting, IAM y Operations (mermas). Las tres operaciones de mermas se incluyen por su relación con US37, aunque ya estaban disponibles en el Sprint 3.
+
+Adicionalmente, se dispone de OpenAPI (`/openapi/v1.json`) y Scalar (`/scalar/v1`), que son accesos de documentación y no operaciones REST del negocio.
+
+---
+
+**Ejemplos de solicitudes y respuestas basados en los contratos REST**
+
+Los siguientes ejemplos utilizan claves JSON en `camelCase`, siguiendo la serialización de ASP.NET Core. Se muestran escenarios de éxito y error que pueden reproducirse desde Scalar utilizando datos de prueba y autenticación válida cuando corresponda.
+
+**Ejemplo 1. Monitoring — Consultar alertas (TS10)**
+
+**Solicitud:** `GET /api/v1/alerts`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+[
+  {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "productId": "55555555-5555-4555-8555-555555555555",
+    "lotId": null,
+    "attendedByUserId": null,
+    "alertType": "LowStock",
+    "status": "Pending",
+    "message": "Producto con existencias bajas",
+    "createdAt": "2026-11-30T16:00:00Z",
+    "attendedAt": null
+  }
+]
+```
+
+La respuesta permite identificar el producto asociado, el tipo de alerta y su estado. El servicio `GET /api/v1/alerts/{id}` permite consultar el detalle de una alerta, mientras que `PATCH /api/v1/alerts/{id}/attention` permite registrar su atención.
+
+---
+
+**Ejemplo 2. Monitoring — Evaluar condiciones del inventario (TS10)**
+
+**Solicitud:** `POST /api/v1/alerts/evaluations`
+
+**Cabecera requerida:** `Idempotency-Key: 11111111-1111-4111-8111-111111111111`
+
+```json
+{
+  "reason": "Revisión del inventario al cierre"
+}
+```
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+{
+  "id": "22222222-2222-4222-8222-222222222222",
+  "userId": "33333333-3333-4333-8333-333333333333",
+  "evaluatedAt": "2026-12-01T14:00:00Z",
+  "businessDate": "2026-12-01",
+  "rulesVersion": 1,
+  "productsExamined": 12,
+  "lotsExamined": 8,
+  "createdAlertIds": [
+    "44444444-4444-4444-8444-444444444444"
+  ],
+  "resolvedAlertIds": [],
+  "conditionsStillActive": 1
+}
+```
+
+El servicio permite evaluar las condiciones del inventario de acuerdo con las reglas vigentes, identificando productos con stock bajo o lotes próximos a vencer.
+
+La evaluación se realiza **bajo demanda**, no mediante un proceso periódico automático, y no modifica las existencias.
+
+---
+
+**Ejemplo 3. Monitoring — Actualizar reglas de alertas (TS10)**
+
+**Solicitud:** `PUT /api/v1/alert-rules`
+
+```json
+{
+  "advanceDays": 7,
+  "lowStockEnabled": true,
+  "outOfStockEnabled": true,
+  "expiringEnabled": true,
+  "expiredEnabled": true,
+  "expectedVersion": 1
+}
+```
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+{
+  "advanceDays": 7,
+  "lowStockEnabled": true,
+  "outOfStockEnabled": true,
+  "expiringEnabled": true,
+  "expiredEnabled": true,
+  "version": 2
+}
+```
+
+Esta operación permite configurar las condiciones que se utilizarán durante la evaluación de alertas. El parámetro `advanceDays` define el período de anticipación de los vencimientos, mientras que `expectedVersion` evita sobrescribir una configuración modificada previamente.
+
+---
+
+**Ejemplo 4. Operations — Consultar mermas registradas (US37)**
+
+**Solicitud:** `GET /api/v1/wastes`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+[
+  {
+    "id": "66666666-6666-4666-8666-666666666666",
+    "productId": "55555555-5555-4555-8555-555555555555",
+    "lotId": null,
+    "userId": "33333333-3333-4333-8333-333333333333",
+    "quantity": 2,
+    "reason": "Producto dañado",
+    "registeredAt": "2026-11-30T14:20:00Z"
+  }
+]
+```
+
+La consulta permite recuperar las mermas registradas, incluyendo el producto afectado, su cantidad y el motivo de la pérdida.
+
+La US37 contempla la consulta del historial de mermas mediante un recurso del contexto Operations que ya se encontraba disponible anteriormente.
+
+---
+
+**Ejemplo 5. Reporting — Consultar resumen de ventas (TS11)**
+
+**Solicitud:** `GET /api/v1/reports/sales-summary?from=2026-11-01&to=2026-11-30`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+{
+  "salesCount": 2,
+  "totalAmount": 26.60
+}
+```
+
+El servicio permite obtener la cantidad de ventas confirmadas y el importe total generado durante el período seleccionado.
+
+Los parámetros `from` y `to` permiten establecer las fechas de inicio y fin de la consulta. Cuando no existen ventas confirmadas, los indicadores acumulados pueden presentar valores en cero.
+
+---
+
+**Ejemplo 6. Reporting — Consultar productos más vendidos (TS12)**
+
+**Solicitud:** `GET /api/v1/reports/top-products?from=2026-11-01&to=2026-11-30&limit=10`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+[
+  {
+    "productId": "55555555-5555-4555-8555-555555555555",
+    "productName": "Arroz",
+    "quantitySold": 7
+  }
+]
+```
+
+Este endpoint permite consultar un ranking de productos de acuerdo con las cantidades vendidas durante un período.
+
+El parámetro `limit` determina el número máximo de productos presentados y admite valores entre 1 y 100.
+
+---
+
+**Ejemplo 7. Reporting — Consultar indicadores del Dashboard (TS11)**
+
+**Solicitud:** `GET /api/v1/reports/dashboard`
+
+**Respuesta ilustrativa — `200 OK` para Administrador:**
+
+```json
+{
+  "from": "2026-11-02",
+  "to": "2026-12-01",
+  "periodTimeZone": "UTC",
+  "canViewFinancialMetrics": true,
+  "operations": {
+    "productsCount": 1,
+    "activeProductsCount": 1,
+    "lowStockProductsCount": 1,
+    "outOfStockProductsCount": 0,
+    "activeStockUnits": 3,
+    "pendingManagedAlerts": 0,
+    "attendedActiveAlerts": 0,
+    "unverifiedLegacyPendingAlerts": 0,
+    "lastEvaluationAt": null
+  },
+  "financial": {
+    "confirmedSalesCount": 2,
+    "grossSalesAmount": 26.60,
+    "confirmedPurchasesCount": 1,
+    "grossPurchasesAmount": 38.00
+  }
+}
+```
+
+La respuesta permite consultar indicadores operativos relacionados con inventario y alertas, así como información financiera del negocio.
+
+El acceso a los indicadores financieros depende del rol autenticado. Los usuarios con rol Empleado reciben la información operativa, sin el bloque `financial`.
+
+---
+
+**Ejemplo 8. IAM — Inicio de sesión y consulta de identidad (TS13)**
+
+**Solicitud:** `POST /api/v1/auth/login`
+
+```json
+{
+  "email": "usuario.ejemplo@bodego.test",
+  "password": "ContrasenaDePrueba123!"
+}
+```
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+{
+  "accessToken": "<jwt_de_ejemplo>",
+  "tokenType": "Bearer",
+  "expiresAt": "2026-12-01T15:00:00Z",
+  "user": {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "name": "Administrador de prueba",
+    "email": "usuario.ejemplo@bodego.test",
+    "roleId": 1,
+    "role": "Administrador",
+    "isAdministrator": true
+  }
+}
+```
+
+La operación permite autenticar usuarios utilizando su correo electrónico y contraseña. Si las credenciales son válidas, el Backend devuelve un token JWT y la información de la cuenta.
+
+Para consultar la identidad del usuario autenticado se utiliza:
+
+`GET /api/v1/auth/me`
+
+Esta operación requiere enviar el token mediante la cabecera `Authorization: Bearer <token>`.
+
+El JWT mostrado es un marcador ficticio y no corresponde a una credencial real.
+
+---
+
+**Ejemplo 9. IAM — Registro de usuarios y consulta de roles (TS14 y TS15)**
+
+**Solicitud:** `POST /api/v1/users` con JWT de Administrador.
+
+```json
+{
+  "name": "Empleado de prueba",
+  "email": "empleado.ejemplo@bodego.test",
+  "password": "ClaveDeDemostracion2026!",
+  "roleId": 2
+}
+```
+
+**Respuesta ilustrativa — `201 Created`:**
+
+```json
+{
+  "id": "77777777-7777-4777-8777-777777777777",
+  "name": "Empleado de prueba",
+  "email": "empleado.ejemplo@bodego.test",
+  "roleId": 2,
+  "active": true,
+  "createdAt": "2026-12-01T14:30:00Z"
+}
+```
+
+El registro de usuarios permite crear cuentas asignando un nombre, correo electrónico, contraseña y rol. La respuesta no incluye la contraseña del usuario.
+
+Adicionalmente, para consultar los roles disponibles se utiliza:
+
+**Solicitud:** `GET /api/v1/roles`
+
+**Respuesta ilustrativa — `200 OK`:**
+
+```json
+[
+  {
+    "id": 1,
+    "name": "Administrador"
+  },
+  {
+    "id": 2,
+    "name": "Empleado"
+  }
+]
+```
+
+Las operaciones de administración de usuarios y roles requieren permisos administrativos.
+
+---
+
+**Ejemplo 10. Respuestas de error**
+
+Los servicios REST pueden devolver respuestas de error mediante estructuras compatibles con `application/problem+json`, de acuerdo con las validaciones aplicadas en los controladores de ASP.NET Core.
+
+**Respuesta esquemática — `404 Not Found`:**
+
+```json
+{
+  "type": "about:blank",
+  "title": "No se encontró la alerta solicitada.",
+  "status": 404
+}
+```
+
+Los principales códigos HTTP contemplados son:
+
+| Código HTTP | Descripción |
+|---|---|
+| `200 OK` | La consulta u operación se procesó correctamente. |
+| `201 Created` | Se creó satisfactoriamente un nuevo recurso. |
+| `400 Bad Request` | La solicitud contiene información o parámetros inválidos. |
+| `401 Unauthorized` | No se proporcionó autenticación válida. |
+| `403 Forbidden` | El usuario no cuenta con permisos suficientes. |
+| `404 Not Found` | El recurso solicitado no fue encontrado. |
+| `409 Conflict` | La operación presenta un conflicto de estado, versión o idempotencia. |
+| `429 Too Many Requests` | Se superó el límite permitido de intentos de autenticación. |
+
+Estos códigos no necesariamente corresponden a todos los endpoints; su aplicación depende de las reglas del recurso solicitado.
+
+---
+
+**EVIDENCIA: Documentación de servicios REST mediante Scalar**
+
+La interfaz Scalar permite revisar las operaciones agrupadas por **Monitoring, Reporting, IAM y Operations**, según las etiquetas definidas en los controladores. Para esta sección se presentan capturas de los grupos documentados y vistas donde pueden observarse los parámetros, cuerpos de solicitud y esquemas de respuesta.
+
+**Monitoring — Listado de endpoints**
+
+![Documentación de endpoints de Monitoring](recursos/imagenes/scalarMonitoringDocs4AW.jpg)
+
+*Listado de servicios REST para alertas, evaluación bajo demanda, atención de alertas y reglas configurables.*
+
+**Reporting — Listado de endpoints**
+
+![Documentación de endpoints de Reporting](recursos/imagenes/scalarReportingDocs4AW.jpg)
+
+*Listado de consultas de ventas, productos más vendidos, Dashboard y reportes analíticos complementarios.*
+
+**IAM — Listado de endpoints**
+
+![Documentación de endpoints de IAM](recursos/imagenes/scalarIAMDocs4AW.jpg)
+
+*Listado de operaciones de autenticación, consulta de identidad, usuarios y roles protegidos.*
+
+**Scalar — Vista general de la documentación**
+
+![Vista general de BodeGo API en Scalar](recursos/imagenes/scalarGeneral4AW.jpg)
+
+*Vista general de BodeGo API y los grupos de servicios registrados en OpenAPI.*
+
+**Detalle de parámetros y respuestas en Scalar**
+
+![Detalle de evaluación de alertas](recursos/imagenes/scalarEvaluacionAlertas4AW.jpg)
+
+*Detalle de `POST /api/v1/alerts/evaluations`, incluyendo el cuerpo JSON, la cabecera `Idempotency-Key` y la respuesta.*
+
+![Detalle del resumen de ventas](recursos/imagenes/scalarResumenVentas4AW.jpg)
+
+*Detalle de `GET /api/v1/reports/sales-summary`, con sus filtros de fecha y respuesta.*
+
+![Detalle del inicio de sesión](recursos/imagenes/scalarLogin4AW.jpg)
+
+*Detalle de `POST /api/v1/auth/login`, mostrando su contrato de solicitud y respuesta sin exponer tokens reales.*
+
+![Detalle de usuarios y roles](recursos/imagenes/scalarUsuariosRoles4AW.jpg)
+
+*Detalle de las operaciones protegidas `GET /api/v1/users` y `GET /api/v1/roles`.*
+
+---
+
+**Repositorio y commits relacionados con la documentación de servicios**
+
+- **Repositorio:** [SirEthan04/Proxy_Web_App_Back-end](https://github.com/SirEthan04/Proxy_Web_App_Back-end).
+
+**Conclusión**
+
+La revisión del Backend final permitió documentar **25 operaciones REST** correspondientes a Monitoring, Reporting, IAM y las consultas de mermas asociadas a Operations.
+
+La tabla especifica los métodos HTTP, parámetros y respuestas principales, mientras que los ejemplos JSON permiten comprender los contratos REST y los escenarios de validación.
+
+Asimismo, las capturas de Scalar y las referencias a commits complementan la evidencia técnica de los servicios implementados y documentados durante el Sprint 4.
+
+---
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4, la documentación del despliegue de **BodeGo — Aplicaciones Web** se enfocó en el **Backend**, desarrollado con **ASP.NET Core (.NET 10) y C#**, utilizando **Entity Framework Core** y una base de datos **MySQL externa**. La API se aloja en **Render** y se ejecuta mediante **Docker**, con variables de entorno para administrar la configuración de producción, la conexión a la base de datos, la autenticación y la seguridad de las solicitudes.
+
+Esta infraestructura permite alojar los servicios REST asociados a **Monitoring, Reporting e Identity and Access Management (IAM)**, así como las consultas del contexto **Operations**. A continuación, se presenta la configuración del servicio y las evidencias de su publicación en Render.
+
+---
+
+**Despliegue del Backend en Render**
+
+**Paso 1. Vinculación del repositorio de GitHub**
+
+El servicio web del Backend se encuentra vinculado al repositorio **`SirEthan04/Proxy_Web_App_Back-end`** de GitHub. Esta integración permite que Render obtenga el código fuente de la API y ejecute el proceso de construcción correspondiente a la rama seleccionada.
+
+![Selección del repositorio del Backend en Render](recursos/imagenes/backdeployAW1.jpg)
+
+*Repositorio de GitHub seleccionado para el servicio de despliegue del Backend de BodeGo.*
+
+**Paso 2. Configuración general del servicio y del entorno Docker**
+
+El servicio se identifica como **`bodego-api`**, utiliza la rama **`develop`** y se encuentra configurado para ejecutarse con **Docker** en la región **Virginia (US East)** de Render. El contenedor permite compilar y ejecutar el proyecto ASP.NET Core de forma consistente con la configuración de producción.
+
+![Configuración del servicio Backend en Render](recursos/imagenes/backdeployAW2.jpg)
+
+*Configuración del servicio web que aloja la API de BodeGo.*
+
+![Configuración del Backend con Docker](recursos/imagenes/backdeployAW3.jpg)
+
+*Selección de la rama `develop` y del entorno Docker para la construcción del Backend.*
+
+**Paso 3. Configuración del plan y del ambiente de producción**
+
+Se presenta la configuración del plan **Free** de Render y del entorno de ejecución de ASP.NET Core. Para el ambiente de producción se contemplan las variables **`ASPNETCORE_ENVIRONMENT`** y **`DOTNET_ENVIRONMENT`** con el valor **`Production`**, lo cual permite aplicar las configuraciones previstas para el servicio publicado.
+
+![Plan y entorno de producción del Backend](recursos/imagenes/backdeployAW4.jpg)
+
+*Configuración del plan de alojamiento y del entorno `Production` del servicio Backend.*
+
+**Paso 4. Configuración de autenticación JWT**
+
+El Backend utiliza autenticación basada en **JSON Web Tokens (JWT)**. Su configuración contempla las variables **`Jwt__Issuer`**, **`Jwt__Audience`**, **`Jwt__LifetimeMinutes`** y **`Jwt__SigningKeyBase64`**, necesarias para la emisión y validación de tokens de acceso. Esta configuración da soporte a los servicios de inicio de sesión, consulta de identidad y protección de operaciones administrativas del contexto IAM.
+
+![Configuración de JWT en Render](recursos/imagenes/backdeployAW5.jpg)
+
+*Variables de entorno utilizadas para configurar la autenticación JWT. Los valores sensibles deben mantenerse ocultos.*
+
+**Paso 5. Configuración de la conexión con MySQL**
+
+La comunicación del Backend con la base de datos se configura mediante la variable **`ConnectionStrings__DefaultConnection`**, que contiene la información necesaria para conectarse a **MySQL**. Esta conexión permite almacenar y consultar los datos utilizados por las funcionalidades de inventario, alertas, mermas, reportes y gestión de usuarios.
+
+![Conexión del Backend con MySQL](recursos/imagenes/backdeployAW6.jpg)
+
+*Configuración de la cadena de conexión del Backend hacia la base de datos MySQL, sin mostrar credenciales.*
+
+**Paso 6. Configuración de CORS para las solicitudes HTTP**
+
+El servicio contempla la variable **`Cors__AllowedOrigins__0`** para definir los orígenes autorizados a comunicarse con la API. La configuración CORS permite controlar las solicitudes realizadas desde aplicaciones cliente y, en producción, requiere orígenes HTTPS definidos correctamente.
+
+![Configuración de CORS en Render](recursos/imagenes/backdeployAW7.jpg)
+
+*Configuración de los orígenes permitidos para acceder al Backend mediante solicitudes HTTP.*
+
+**Paso 7. Publicación y verificación del servicio Backend**
+
+El panel de Render permite revisar el historial de despliegues, sus registros de ejecución y el estado del servicio. La evidencia presenta el despliegue del Backend con el estado **`Deploy succeeded / Live`**, correspondiente a la ejecución de la API en Render.
+
+**URL del Backend:** https://bodego-api-2puc.onrender.com
+
+![Despliegue exitoso del Backend en Render](recursos/imagenes/backdeployAW8.jpg)
+
+*Estado de publicación y registros de ejecución del servicio Backend en Render.*
+
+Como parte de los ajustes del Sprint 4, el Backend contempla la documentación de sus servicios mediante **OpenAPI y Scalar**. La opción **`ApiDocumentation:Enabled`** puede habilitarse en Render mediante **`ApiDocumentation__Enabled=true`**. Cuando esta configuración se encuentra activa, es posible consultar el documento OpenAPI en **`/openapi/v1.json`** y la interfaz de Scalar en **`/scalar/v1`**.
+
+El despliegue en Render proporciona el entorno de ejecución del Backend de BodeGo y permite disponer de sus servicios REST desde una dirección pública. La configuración de Docker, MySQL, JWT y CORS, junto con la documentación OpenAPI y Scalar, constituye la base técnica para ejecutar las funcionalidades consideradas en el Sprint 4. La confirmación de una revisión específica del código requiere comprobar el identificador del commit publicado y las respuestas reales de los servicios.
+
+---
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, el equipo de BodeGo organizó la colaboración alrededor del desarrollo y la consolidación de los servicios REST del **Backend de Aplicaciones Web**, implementado con **ASP.NET Core y C#**, **Entity Framework Core** y **MySQL**. Las actividades se enfocaron en los bounded contexts **Monitoring, Reporting e Identity and Access Management (IAM)**, así como en la consulta de mermas de **Operations**, de acuerdo con las historias seleccionadas para el Sprint Backlog 4.
+
+La organización del trabajo consideró las responsabilidades definidas en **Aspect Leaders and Collaborators** y el seguimiento de las tareas **TSK160–TSK223**. Para coordinar los cambios de código se utilizó el repositorio del Backend en GitHub, trabajando con ramas de desarrollo, commits y Pull Requests que permiten integrar los avances en la rama `develop`.
+
+Para evidenciar la colaboración se presentan las secciones **Insights**, **Contributors** y **Commits** del repositorio del Backend. Estas vistas permiten consultar la evolución de las contribuciones, identificar autores y relacionar los cambios registrados con las funcionalidades documentadas durante el sprint.
+
+**Colaboración en el Backend**
+
+Durante el Sprint 4, el trabajo del Backend se concentró en la implementación y revisión de los servicios de alertas de inventario, evaluación de condiciones de stock y vencimiento, consulta de mermas, reportes de ventas, indicadores del Dashboard y operaciones de autenticación y autorización mediante JWT.
+
+**Insights**
+
+![Estructura / Backend Insight Sprint 4](recursos/imagenes/insightsBack4AW.jpg)
+
+*Estadísticas de actividad del repositorio del Backend en GitHub Insights, utilizadas para observar la evolución de las contribuciones y los cambios integrados.*
+
+**Contributors**
+
+![Estructura / Backend Contributors Sprint 4](recursos/imagenes/contributorsBack4AW.jpg)
+
+*Vista de Contributors del repositorio del Backend, que permite identificar la participación registrada de los autores y su evolución en GitHub.*
+
+**Commits**
+
+![Estructura / Backend Commits Sprint 4](recursos/imagenes/backcommits4AW.jpg)
+
+*Historial de commits de la rama `develop` del Backend, con los cambios de Reporting, documentación y configuración de Scalar incluidos en las evidencias de desarrollo del Sprint 4.*
+
+---
+
+El uso de GitHub para organizar ramas, registrar commits y fusionar Pull Requests permitió mantener la trazabilidad de los avances del Backend. Las capturas de Insights, Contributors y Commits complementan el Sprint Backlog y las evidencias de desarrollo, ejecución, documentación y despliegue, facilitando la revisión del trabajo colaborativo y la identificación de las contribuciones verificables durante el Sprint 4.
+
+---
 
 ## 5.3. Validation Interviews
 
