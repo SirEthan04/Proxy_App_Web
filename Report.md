@@ -4084,7 +4084,7 @@ La interfaz Scalar permite revisar las operaciones agrupadas por **Monitoring, R
 
 **Detalle de parámetros y respuestas en Scalar**
 
-![Detalle de evaluación de alertas](recursos/imagenes/sprint4evaluacionesalertas.jpg)
+![Detalle de evaluación de alertas](recursos/imagenes/sprint4evaluacionalertas.jpg)
 
 *Detalle de `POST /api/v1/alerts/evaluations`, incluyendo el cuerpo JSON, la cabecera `Idempotency-Key` y la respuesta.*
 
