@@ -46,6 +46,8 @@
 
 # 12 de septiembre de 2026
 
+</div>
+
 ---
 
 # Registro de Versiones del Informe
