@@ -1626,7 +1626,7 @@ El equipo de BodeGo organiza su entorno de trabajo en tres componentes: la Landi
 | :--- | :--- |
 | **GitHub Pages** | Landing Page pública de BodeGo: https://sirethan04.github.io/Proxy_App_Web_LandingPage/ |
 | **Firebase Hosting** | Frontend web desarrollado en Vue: https://bodego-frontend-9tgh.onrender.com/ |
-| **Render** | URL base del Backend REST en ASP.NET Core: user: admin@bodego.com contraseña: 123456789das |
+| **Render** | URL base del Backend REST en ASP.NET Core: user: Dany@bodego.com / contraseña: 123456789das |
 
 #### Repositorios del proyecto
 
@@ -2345,7 +2345,7 @@ Las actividades realizadas comprendieron:
 
 **Enlace de la aplicación:**
 
-https://proxy-app-web-a4eca.firebaseapp.com/
+https://bodego-frontend-v2.onrender.com
 
 En esta versión publicada, el acceso al inicio de sesión y la visualización de los datos de productos se encontraban disponibles. Sin embargo, las operaciones de modificación todavía presentaban limitaciones debido a la dependencia de información de categorías que no se encontraba disponible en la configuración utilizada de MockAPI.
 
@@ -4193,7 +4193,7 @@ El servicio contempla la variable **`Cors__AllowedOrigins__0`** para definir los
 
 El panel de Render permite revisar el historial de despliegues, sus registros de ejecución y el estado del servicio. La evidencia presenta el despliegue del Backend con el estado **`Deploy succeeded / Live`**, correspondiente a la ejecución de la API en Render.
 
-**URL del Backend:** https://bodego-api-2puc.onrender.com
+**URL del Backend:** https://bodego-api-v2.onrender.com
 
 ![Despliegue exitoso del Backend en Render](recursos/imagenes/backdeployAW8.jpg)
 
@@ -4565,9 +4565,9 @@ En esta sección se presenta el video **About-the-Team de BodeGo**, en el cual l
 ### Despliegues de la aplicación
 
 - **Landing Page**: https://sirethan04.github.io/Proxy_App_Web_LandingPage/
-- **Frontend web**: https://bodego-frontend-9tgh.onrender.com/
-- **URL base del Backend REST**: user: admin@bodego.com contraseña: 123456789das
-- **Documentación OpenAPI y Scalar en el informe**: 
+- **Frontend web**: https://bodego-frontend-v2.onrender.com
+- **URL base del Backend REST**: user admin: Dany@bodego.com / contraseña: 123456789das | user empleado: empleado@bodego.com / contraseña: 123456789cha
+- **Documentación OpenAPI y Scalar en el informe**: https://bodego-api-v2.onrender.com
 
 ### Gestión del proyecto
 
