@@ -3655,7 +3655,7 @@ En esta etapa se priorizaron los servicios para consultar y evaluar alertas de i
 
 **Video demostrativo de los servicios REST**
 
-**URL:** [Agregar enlace del video de ejecución del Backend en Scalar]
+**URL:** https://youtu.be/6ZSq4Wv5_ME
 
 Las evidencias presentadas permiten visualizar los avances alcanzados durante el Sprint 4 en los servicios REST del Backend de BodeGo, especialmente en las funcionalidades de monitoreo, reportes comerciales y gestión de identidad.
 
