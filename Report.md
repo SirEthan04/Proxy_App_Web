@@ -4060,43 +4060,45 @@ La interfaz Scalar permite revisar las operaciones agrupadas por **Monitoring, R
 
 **Monitoring — Listado de endpoints**
 
-![Documentación de endpoints de Monitoring](recursos/imagenes/scalarMonitoringDocs4AW.jpg)
+![Documentación de endpoints de Monitoring](recursos/imagenes/sprint4monitoring.jpg)
 
 *Listado de servicios REST para alertas, evaluación bajo demanda, atención de alertas y reglas configurables.*
 
 **Reporting — Listado de endpoints**
 
-![Documentación de endpoints de Reporting](recursos/imagenes/scalarReportingDocs4AW.jpg)
+![Documentación de endpoints de Reporting](recursos/imagenes/sprint4reporting.jpg)
 
 *Listado de consultas de ventas, productos más vendidos, Dashboard y reportes analíticos complementarios.*
 
 **IAM — Listado de endpoints**
 
-![Documentación de endpoints de IAM](recursos/imagenes/scalarIAMDocs4AW.jpg)
+![Documentación de endpoints de IAM](recursos/imagenes/sprint4iam.jpg)
 
 *Listado de operaciones de autenticación, consulta de identidad, usuarios y roles protegidos.*
 
 **Scalar — Vista general de la documentación**
 
-![Vista general de BodeGo API en Scalar](recursos/imagenes/scalarGeneral4AW.jpg)
+![Vista general de BodeGo API en Scalar](recursos/imagenes/sprint4scalar.jpg)
 
 *Vista general de BodeGo API y los grupos de servicios registrados en OpenAPI.*
 
 **Detalle de parámetros y respuestas en Scalar**
 
-![Detalle de evaluación de alertas](recursos/imagenes/scalarEvaluacionAlertas4AW.jpg)
+![Detalle de evaluación de alertas](recursos/imagenes/sprint4evaluacionesalertas.jpg)
 
 *Detalle de `POST /api/v1/alerts/evaluations`, incluyendo el cuerpo JSON, la cabecera `Idempotency-Key` y la respuesta.*
 
-![Detalle del resumen de ventas](recursos/imagenes/scalarResumenVentas4AW.jpg)
+![Detalle del resumen de ventas](recursos/imagenes/sprint4resumenventas.jpg)
 
 *Detalle de `GET /api/v1/reports/sales-summary`, con sus filtros de fecha y respuesta.*
 
-![Detalle del inicio de sesión](recursos/imagenes/scalarLogin4AW.jpg)
+![Detalle del inicio de sesión](recursos/imagenes/sprint4login.jpg)
 
 *Detalle de `POST /api/v1/auth/login`, mostrando su contrato de solicitud y respuesta sin exponer tokens reales.*
 
-![Detalle de usuarios y roles](recursos/imagenes/scalarUsuariosRoles4AW.jpg)
+![Detalle de usuarios y roles](recursos/imagenes/sprint4user.jpg)
+
+![Detalle de usuarios y roles](recursos/imagenes/sprint4roles.jpg)
 
 *Detalle de las operaciones protegidas `GET /api/v1/users` y `GET /api/v1/roles`.*
 
