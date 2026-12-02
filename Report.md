@@ -4456,7 +4456,7 @@ Esta evaluación corresponde a una inspección heurística visual; sus hallazgos
 
 En esta sección se presenta el video de BodeGo, en el cual se comunica la problemática que aborda la plataforma, su propuesta de valor y las principales funcionalidades destinadas a mejorar la gestión de inventarios y las operaciones de los minimarkets.
 
-**Video About-the-Product:** [https://youtu.be/VCTRhL0PRmo](https://youtu.be/dVz4Y8_cEV0)
+**Video About-the-Product:** https://youtu.be/1KKSLYfrur8
 
 # Conclusiones
 
@@ -4484,7 +4484,7 @@ Durante el Sprint 4 se avanzó en la consolidación de los servicios REST del Ba
 
 En esta sección se presenta el video **About-the-Team de BodeGo**, en el cual los integrantes del equipo comparten sus experiencias durante el desarrollo del proyecto, describiendo las actividades realizadas, las responsabilidades asumidas y los principales desafíos enfrentados a lo largo de los sprints. Asimismo, se destacan los logros alcanzados, el trabajo colaborativo y las competencias desarrolladas durante la implementación de la plataforma.
 
-**Video About-the-Team:** [(https://youtu.be/dVz4Y8_cEV0)](https://youtu.be/pTuJ9HVri9Q)
+**Video About-the-Team:** https://youtu.be/pTuJ9HVri9Q
 
 ---
 
