@@ -2156,7 +2156,7 @@ Las siguientes evidencias permiten revisar la presentación de la Landing Page d
 
 ---
 
-![Actualización de Nuestra Plataforma para Aplicaciones Web](recursos/imagenes/sprint1landingvista.jpg)
+![Actualización de Nuestra Plataforma para Aplicaciones Web](recursos/imagenes/sprint1landingvista3.jpg)
 
 ---
 
