@@ -2064,15 +2064,15 @@ Para el despliegue de producción, se debe establecer la URL pública del Backen
 - Backend: https://github.com/SirEthan04/Proxy_Web_App_Back-end
 
 ## 5.2. Landing Page, Services & Applications Implementation
-### 5.2.1. Sprint 1
-## Sprint 1 - Desarrollo de la Landing Page de BodeGo
-Durante el Sprint 1, el equipo se enfocó en desarrollar la primera versión funcional de la Landing Page de BodeGo.
-El objetivo fue transformar los wireframes y diseños realizados previamente en una página web funcional que permitiera presentar de manera clara la solución propuesta para los minimarkets.
+# 5.2.1. Sprint 1
+
+**Sprint 1 – Desarrollo de la Landing Page de BodeGo**
+
+Durante el Sprint 1, el equipo de BodeGo se enfocó en desarrollar la primera versión funcional de la Landing Page utilizando HTML, CSS y JavaScript. El objetivo fue presentar la propuesta de valor del producto, comunicar sus principales beneficios y funcionalidades, explicar su funcionamiento y ofrecer un medio de contacto para potenciales usuarios interesados en la solución.
 
 #### 5.2.1.1. Sprint Planning 1
 
-El print Planning permitió organizar las actividades que serían desarrolladas durante el Sprint 1.
-En esta reunión se definió como objetivo principal implementar la Landing Page de BodeGo.
+El Sprint Planning permitió organizar las actividades que serían desarrolladas durante el Sprint 1. En esta reunión se definió como objetivo principal implementar la primera versión funcional de la Landing Page de BodeGo.
 
 | Sprint # | Sprint 1 |
 |---|---|
@@ -2086,7 +2086,7 @@ En esta reunión se definió como objetivo principal implementar la Landing Page
 | **Sprint 0 Retrospective Summary** | No existe un sprint previo ni una retrospectiva anterior. |
 | **Sprint Goal & User Stories** | US01 – Visualización de la propuesta de valor (2 SP); US02 – Consulta de beneficios del producto (2 SP); US03 – Presentación informativa de funcionalidades (3 SP); US04 – Explicación de los pasos de uso de BodeGo (2 SP); US05 – Formulario de contacto comercial (4 SP). |
 | **Sprint 1 Goal** | Desarrollar una Landing Page funcional y responsive que presente la propuesta de valor de BodeGo, sus beneficios, funcionalidades y pasos de uso, e incluya un formulario de contacto para potenciales usuarios. |
-| **Sprint 1 Velocity** | No disponible como velocidad histórica, al tratarse del primer sprint. Capacidad planificada: **13 Story Points**. |
+| **Sprint 1 Velocity** | No se dispone de un registro histórico de velocidad al tratarse del primer sprint. Los 13 Story Points corresponden al alcance planificado. |
 | **Sum of Story Points** | **13 Story Points** |
 
 #### 5.2.1.2. Aspect Leaders and Collaborators
@@ -2105,115 +2105,102 @@ Durante el Sprint 1, el equipo de BodeGo distribuyó las responsabilidades neces
 
 Durante el Sprint 1, las actividades estuvieron orientadas al desarrollo de la primera versión funcional de la Landing Page de BodeGo.
 
-El objetivo principal fue transformar los wireframes y mockups previamente diseñados en una interfaz web funcional que permita comunicar la propuesta de valor del producto, presentar sus principales funcionalidades y captar potenciales usuarios interesados en la solución.
+El objetivo principal fue transformar los wireframes y mockups previamente diseñados en una interfaz web funcional que permitiera comunicar la propuesta de valor del producto, presentar sus principales funcionalidades y captar potenciales usuarios interesados en la solución.
 
-![Evidencia Sprint Backlog n1](https://github.com/SirEthan04/Proxy_Open_Source/blob/main/Recursos/images/EvidenciaSprintBacklog%20N1.jpg)
-Enlace: https://trello.com/invite/b/6aac64ebaf51e9bfb4c107de/ATTI7980c4d39c19509f8439a763ed2f3081F674FEDD/bodego
+![Evidencia del Sprint Backlog 1](https://github.com/SirEthan04/Proxy_Open_Source/blob/main/Recursos/images/EvidenciaSprintBacklog%20N1.jpg)
 
----
+**Enlace:** https://trello.com/invite/b/6aac64ebaf51e9bfb4c107de/ATTI7980c4d39c19509f8439a763ed2f3081F674FEDD/bodego
 
-| **User Story ID** | **Story Title** | **Task ID** | **Task Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| User Story ID | Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
 | US01 | Visualización de la propuesta de valor | TSK001 | Create Landing Page structure | Preparar la estructura HTML inicial y los estilos generales de la Landing Page a partir de los wireframes del producto. | 2 | Dany | Hecho |
 | US01 | Visualización de la propuesta de valor | TSK002 | Implement navigation bar | Desarrollar la barra de navegación con el logotipo, los enlaces a las secciones informativas y el botón principal de acción. | 2 | Dany | Hecho |
 | US01 | Visualización de la propuesta de valor | TSK003 | Implement hero section | Implementar el título, la propuesta de valor, la imagen principal y los botones de acción del encabezado de BodeGo. | 3 | Dany | Hecho |
 | US02 | Consulta de beneficios del producto | TSK004 | Implement benefits section | Implementar la sección de beneficios destacando la organización del inventario, la reducción de pérdidas y la mejora de las actividades operativas. | 4 | Mateo | Hecho |
 | US02 | Consulta de beneficios del producto | TSK005 | Implement impact section | Incorporar los mensajes y recursos visuales que explican el impacto esperado de BodeGo en la gestión de un minimarket. | 2 | Mateo | Hecho |
-| US03 | Presentación informativa de funcionalidades | TSK006 | Implement features section | Desarrollar las tarjetas informativas que presentan las funcionalidades de inventario, operaciones, monitoreo y reportes. | 3 | Yorch | Hecho |
+| US03 | Presentación informativa de funcionalidades | TSK006 | Implement features section | Desarrollar las tarjetas informativas que presentan las funcionalidades de inventario, operaciones, monitoreo y reportes. | 3 | Jhorch | Hecho |
 | US03 | Presentación informativa de funcionalidades | TSK007 | Adapt features section to responsive layouts | Ajustar la disposición y legibilidad de las tarjetas de funcionalidades para pantallas de escritorio, tablet y móvil. | 2 | Diego | Hecho |
-| US04 | Explicación de los pasos de uso de BodeGo | TSK008 | Implement how it works section | Desarrollar la sección «Cómo funciona» con los pasos generales para registrar productos, controlar inventario y consultar información operativa. | 3 | Yorch | Hecho |
+| US04 | Explicación de los pasos de uso de BodeGo | TSK008 | Implement how it works section | Desarrollar la sección «Cómo funciona» con los pasos generales para registrar productos, controlar inventario y consultar información operativa. | 3 | Jhorch | Hecho |
 | US04 | Explicación de los pasos de uso de BodeGo | TSK009 | Adapt how it works section to responsive layouts | Ajustar la presentación de pasos, textos y elementos visuales de «Cómo funciona» para dispositivos de distintos tamaños. | 2 | Diego | Hecho |
 | US05 | Formulario de contacto comercial | TSK010 | Implement contact form and validation | Crear el formulario de contacto comercial e incorporar las validaciones de campos obligatorios para solicitar información sobre BodeGo. | 4 | Johan | Hecho |
 | US05 | Formulario de contacto comercial | TSK011 | Implement contact details and footer | Desarrollar el pie de página con enlaces informativos, referencias del producto y datos de contacto para los visitantes. | 2 | Johan | Hecho |
 
----
-
 #### 5.2.1.4. Development Evidence for Sprint Review
 
----
+Durante el Sprint 1 se registraron los avances del desarrollo de la Landing Page mediante commits en los repositorios de GitHub. Estos registros permiten identificar las contribuciones realizadas en la estructura, presentación de beneficios, funcionalidades y componentes informativos del sitio web.
 
-| Repository              | Branch                    | Commit ID | Commit Message                          | Commit Message Body                                                            | Committed on |
-| ----------------------- | ------------------------- | --------- | --------------------------------------- | ------------------------------------------------------------------------------ | ------------ |
-| Danysss-cmd/Landing Page Repository | feature/hero-section      | 371ee21   | feat: improve hero section design       | Implementación y mejora del diseño de la sección principal de la Landing Page. | 17/09/2026   |
-| SirEthan04/Landing Page Repository | feature/value-proposition | fa49632   | feat: improve value proposition section | Desarrollo de la sección de beneficios y propuesta de valor del producto.      | 17/09/2026   |
-| Bleim-154/Landing Page Repository | feature/solutions-section | 003f372   | feat: improve solutions section         | Implementación de la sección de soluciones y funcionalidades principales.      | 17/09/2026   |
-| SirEthan04//Landing Page Repository | feature/impact-section    | 7182b63   | feat: improve impact section            | Desarrollo de la sección de impacto mostrando beneficios del producto.         | 17/09/2026   |
-| yowuan/Landing Page Repository | feature/contact-form      | e281064   | feat: improve contact form              | Implementación del formulario de contacto comercial.                           | 17/09/2026   |
-| Dany27-16/Landing Page Repository | feature/footer            | dfb92c0   | feat: improve footer section            | Implementación del footer con información general y enlaces.                   | 17/09/2026   |
-
----
+| Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on |
+|---|---|---|---|---|---|
+| Danysss-cmd/Landing Page Repository | feature/hero-section | `371ee21` | feat: improve hero section design | Implementación y mejora del diseño de la sección principal de la Landing Page. | 17/09/2026 |
+| SirEthan04/Landing Page Repository | feature/value-proposition | `fa49632` | feat: improve value proposition section | Desarrollo de la sección de beneficios y propuesta de valor del producto. | 17/09/2026 |
+| Bleim-154/Landing Page Repository | feature/solutions-section | `003f372` | feat: improve solutions section | Implementación de la sección de soluciones y funcionalidades principales. | 17/09/2026 |
+| SirEthan04/Landing Page Repository | feature/impact-section | `7182b63` | feat: improve impact section | Desarrollo de la sección de impacto mostrando beneficios del producto. | 17/09/2026 |
+| yowuan/Landing Page Repository | feature/contact-form | `e281064` | feat: improve contact form | Implementación del formulario de contacto comercial. | 17/09/2026 |
+| Diego27-16/Landing Page Repository | feature/footer | `dfb92c0` | feat: improve footer | Implementación del footer con información general y enlaces. | 17/09/2026 |
 
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
----
+Las siguientes evidencias permiten revisar la presentación de la Landing Page de BodeGo y sus principales secciones informativas. Se incluyen capturas de la presentación de la plataforma, la demostración del producto y la información del equipo de desarrollo.
 
-![Estructura / Captura 9](recursos/imagenes/nl1.jpg)
+**Nuestra Plataforma**
 
----
-
-![Estructura / Captura 9](recursos/imagenes/nl2.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl3.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl4.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl5.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl6.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl7.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl8.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl9.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl10.jpeg)
-
----
-![Estructura / Captura 9](recursos/imagenes/nl11.jpeg)
+![Actualización de Nuestra Plataforma para Aplicaciones Web](recursos/imagenes/landingAWUP1.jpg)
 
 ---
 
-Landing Page Desplegada: https://sirethan04.github.io/Proxy_App_Web_LandingPage/
+![Actualización de Nuestra Plataforma para Aplicaciones Web](recursos/imagenes/sprint1landingvista.jpg)
 
 ---
+
+![Actualización de Nuestra Plataforma para Aplicaciones Web](recursos/imagenes/sprint1landingvista2.jpg)
+
+---
+
+![Actualización de Nuestra Plataforma para Aplicaciones Web](recursos/imagenes/sprint1landingvista.jpg)
+
+---
+
+*Vista de la sección Nuestra Plataforma con capturas de las funcionalidades del Frontend Web de BodeGo.*
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
-Se ha omitido la sección de la aplicación web debido a que solo se ha desarrollado la Landing Page. Se ofrecerá más información sobre la aplicación en
-una etapa posterior del desarrollo.
+
+Durante el Sprint 1 no se desarrollaron ni documentaron servicios web, debido a que el alcance de esta etapa estuvo enfocado exclusivamente en la implementación de la Landing Page de BodeGo.
+
+Por este motivo, no corresponde presentar documentación de endpoints o servicios REST en esta etapa. La documentación técnica de los servicios de la aplicación se incorporaría en los siguientes sprints, conforme se iniciara el desarrollo del Backend.
 
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
-Se ha omitido la sección de la aplicación web debido a que solo se ha desarrollado la Landing Page. Se ofrecerá más información sobre la aplicación en
-una etapa posterior del desarrollo.
+
+Durante el Sprint 1 se realizó la publicación de la Landing Page de BodeGo mediante **GitHub Pages**, permitiendo disponer de una dirección pública desde la cual los usuarios pueden consultar la presentación del producto.
+
+La publicación permitió verificar el acceso al sitio web y visualizar las secciones informativas desarrolladas durante esta primera etapa.
+
+**Landing Page desplegada:**
+
+https://sirethan04.github.io/Proxy_App_Web_LandingPage/
+
+Esta publicación constituyó el primer despliegue público de BodeGo, permitiendo presentar su propuesta de valor y facilitar el acceso a la información general del producto.
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 1, el equipo organizó las actividades mediante la distribución de responsabilidades y el registro de los cambios realizados en GitHub. La colaboración permitió coordinar el desarrollo de las distintas secciones de la Landing Page y mantener un seguimiento de las contribuciones de los integrantes.
+
+![GitHub Insights del Sprint 1](recursos/imagenes/gh8.png)
+
+*Vista de GitHub Insights del repositorio, utilizada para observar la actividad y las contribuciones registradas durante el Sprint 1.*
+
 ---
 
-![Estructura / Captura 9](recursos/imagenes/gh8.png)
+# 5.2.2. Sprint 2
 
----
+**Sprint 2 – Desarrollo del Frontend Web de BodeGo**
 
-### 5.2.2. Sprint 2
-
-## Sprint 2 - Desarrollo del Frontend Web de BodeGo
-
-Durante el Sprint 2, el equipo se enfocó en desarrollar la primera versión funcional del Frontend Web de BodeGo.
-
-El objetivo fue implementar las principales vistas de la aplicación, permitiendo la navegación entre módulos, consulta del inventario, visualización de productos, alertas, reportes y demás funcionalidades definidas para esta etapa.
+Durante el Sprint 2, el equipo se enfocó en desarrollar la primera versión funcional del Frontend Web de BodeGo utilizando Vue 3. El objetivo fue implementar las principales vistas de la aplicación, permitiendo la navegación entre módulos, consulta del inventario, visualización de productos, alertas, reportes y demás funcionalidades definidas para esta etapa.
 
 #### 5.2.2.1. Sprint Planning 2
 
 El Sprint Planning permitió organizar las actividades correspondientes al desarrollo inicial del Frontend Web de BodeGo. Durante la reunión se seleccionaron las historias US06–US15, orientadas a implementar las vistas y funcionalidades principales de la aplicación, con una estimación total de **36 Story Points** de acuerdo con el Product Backlog actualizado.
 
-| **Sprint #** | **Sprint 2** |
+| Sprint # | Sprint 2 |
 |---|---|
 | **Sprint Planning Background** | El Sprint tiene como objetivo desarrollar la primera versión funcional del Frontend Web de BodeGo utilizando Vue 3, implementando las interfaces y la navegación necesarias para consultar y gestionar visualmente la información del negocio. |
 | **Date** | 04-10-2026 |
@@ -2225,16 +2212,14 @@ El Sprint Planning permitió organizar las actividades correspondientes al desar
 | **Sprint 1 Retrospective Summary** | Se identificó la necesidad de mantener la identidad visual de BodeGo, mejorar la organización de los componentes y continuar con el desarrollo de interfaces adaptables a diferentes dispositivos. |
 | **Sprint Goal & User Stories** | US06 – Visualización del Dashboard operativo (5 SP); US07 – Navegación entre módulos autorizados (4 SP); US08 – Consulta visual del inventario (3 SP); US09 – Consulta visual del detalle de producto (3 SP); US10 – Consulta visual de operaciones de inventario (3 SP); US11 – Búsqueda y filtrado de productos (4 SP); US12 – Visualización de alertas de inventario (3 SP); US13 – Visualización de reportes operativos (4 SP); US14 – Registro visual de productos con validaciones (4 SP); US15 – Consulta visual de documentos comerciales (3 SP). |
 | **Sprint 2 Goal** | Desarrollar la primera versión funcional del Frontend Web de BodeGo, implementando interfaces organizadas y responsive para el Dashboard, inventario, productos, operaciones, alertas, reportes y documentos comerciales, permitiendo la navegación entre módulos y preparando la aplicación para su posterior integración con el Backend. |
-| **Sprint 2 Velocity** | **13 Story Points** como referencia del Sprint 1. La velocidad real del Sprint 2 se determinará al verificar las historias completadas. |
+| **Sprint 2 Velocity** | La velocidad real debe calcularse a partir de los Story Points de las historias aceptadas al cierre del sprint. Los 36 Story Points corresponden al alcance planificado. |
 | **Sum of Story Points** | **36 Story Points** |
-
----
 
 #### 5.2.2.2. Aspect Leaders and Collaborators
 
-Durante el Sprint 2 se identificaron los principales aspectos de trabajo necesarios para implementar el Frontend Web de BodeGo.
+Durante el Sprint 2 se identificaron los principales aspectos de trabajo necesarios para implementar el Frontend Web de BodeGo. Las responsabilidades se distribuyeron considerando la estructura de navegación, las vistas del Dashboard, la gestión del inventario y productos, las alertas, los reportes y el diseño responsive.
 
-| **Team Member (Last Name, First Name)** | **GitHub Username** | **Frontend Structure & Navigation** | **Dashboard & Modules** | **Inventory & Products** | **Alerts & Reports** | **Responsive Design** |
+| Team Member (Last Name, First Name) | GitHub Username | Frontend Structure & Navigation | Dashboard & Modules | Inventory & Products | Alerts & Reports | Responsive Design |
 |---|---|:---:|:---:|:---:|:---:|:---:|
 | Chavez Sandoval, Dany Yohel | Danysss-cmd | L | C | C | C | C |
 | Caldas Bravo, Mateo | Ethan.Matt | C | L | C | C | C |
@@ -2248,26 +2233,24 @@ Durante el Sprint 2, las actividades estuvieron orientadas al desarrollo de la p
 
 El objetivo principal fue implementar las principales vistas de la aplicación y permitir la navegación entre sus diferentes módulos.
 
-![Evidencia Sprint Backlog N2](https://github.com/SirEthan04/Proxy_App_Web/blob/main/recursos/imagenes/Evidencia%20Sprint%20Backlog%20n2.jpg)
+![Evidencia del Sprint Backlog 2](https://github.com/SirEthan04/Proxy_App_Web/blob/main/recursos/imagenes/Evidencia%20Sprint%20Backlog%20n2.jpg)
 
-Enlace: https://trello.com/invite/b/6aac64ebaf51e9bfb4c107de/ATTI7980c4d39c19509f8439a763ed2f3081F674FEDD/bodego
+**Enlace:** https://trello.com/invite/b/6aac64ebaf51e9bfb4c107de/ATTI7980c4d39c19509f8439a763ed2f3081F674FEDD/bodego
 
----
-
-| **User Story ID** | **Story Title** | **Task ID** | **Task Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| User Story ID | Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
 | US06 | Visualización del Dashboard operativo | TSK012 | Implement dashboard layout | Desarrollar la estructura visual del Dashboard operativo en Vue, con secciones para el resumen del negocio y los indicadores principales. | 4 | Mateo | Hecho |
 | US06 | Visualización del Dashboard operativo | TSK013 | Display dashboard indicators | Implementar las tarjetas de indicadores y su presentación cuando no existan datos disponibles en el contexto consultado. | 3 | Mateo | Hecho |
 | US07 | Navegación entre módulos autorizados | TSK014 | Configure application routes | Definir las rutas principales de Vue Router para Dashboard, inventario, operaciones, alertas, reportes y documentos comerciales. | 4 | Dany | Hecho |
 | US07 | Navegación entre módulos autorizados | TSK015 | Implement sidebar navigation | Implementar el menú de navegación y el estado visual del módulo activo, mostrando las opciones correspondientes al perfil utilizado en la interfaz. | 2 | Dany | Hecho |
-| US08 | Consulta visual del inventario | TSK016 | Implement inventory listing | Crear la vista de inventario y la tabla de consulta de productos registrados. | 4 | Yorch | Hecho |
-| US08 | Consulta visual del inventario | TSK017 | Display inventory information | Presentar en la tabla los datos relevantes del producto y las existencias disponibles, incluyendo el estado vacío cuando corresponda. | 3 | Yorch | Hecho |
+| US08 | Consulta visual del inventario | TSK016 | Implement inventory listing | Crear la vista de inventario y la tabla de consulta de productos registrados. | 4 | Jhorch | Hecho |
+| US08 | Consulta visual del inventario | TSK017 | Display inventory information | Presentar en la tabla los datos relevantes del producto y las existencias disponibles, incluyendo el estado vacío cuando corresponda. | 3 | Jhorch | Hecho |
 | US09 | Consulta visual del detalle de producto | TSK018 | Implement product detail view | Desarrollar la vista o panel de detalle al seleccionar un producto desde el listado. | 3 | Johan | Hecho |
 | US09 | Consulta visual del detalle de producto | TSK019 | Display product detail fields | Mostrar la categoría, el precio y la información de existencias del producto consultado, con mensajes para datos no disponibles. | 2 | Johan | Hecho |
 | US10 | Consulta visual de operaciones de inventario | TSK020 | Implement inventory operations view | Desarrollar la interfaz para revisar operaciones y movimientos asociados al inventario. | 3 | Johan | Hecho |
 | US10 | Consulta visual de operaciones de inventario | TSK021 | Display operations history | Implementar la tabla de historial con tipo de operación, producto, cantidad y fecha cuando dichos datos estén disponibles. | 3 | Johan | Hecho |
-| US11 | Búsqueda y filtrado de productos | TSK022 | Implement product search | Implementar la búsqueda de productos mediante el nombre u otro criterio disponible en la vista de inventario. | 3 | Yorch | Hecho |
-| US11 | Búsqueda y filtrado de productos | TSK023 | Implement inventory filters | Incorporar filtros de productos y un mensaje de resultados vacíos cuando no haya coincidencias. | 3 | Yorch | Hecho |
+| US11 | Búsqueda y filtrado de productos | TSK022 | Implement product search | Implementar la búsqueda de productos mediante el nombre u otro criterio disponible en la vista de inventario. | 3 | Jhorch | Hecho |
+| US11 | Búsqueda y filtrado de productos | TSK023 | Implement inventory filters | Incorporar filtros de productos y un mensaje de resultados vacíos cuando no haya coincidencias. | 3 | Jhorch | Hecho |
 | US12 | Visualización de alertas de inventario | TSK024 | Implement alerts module view | Desarrollar la vista para consultar las alertas operativas relacionadas con el inventario. | 4 | Mateo | Hecho |
 | US12 | Visualización de alertas de inventario | TSK025 | Display alert details and states | Mostrar el tipo, mensaje y estado de cada alerta, contemplando una presentación adecuada cuando no existan alertas. | 2 | Mateo | Hecho |
 | US13 | Visualización de reportes operativos | TSK026 | Implement reports module view | Construir la interfaz de reportes operativos con secciones y controles para consultar los reportes disponibles. | 4 | Diego | Hecho |
@@ -2277,108 +2260,95 @@ Enlace: https://trello.com/invite/b/6aac64ebaf51e9bfb4c107de/ATTI7980c4d39c19509
 | US15 | Consulta visual de documentos comerciales | TSK030 | Implement commercial documents view | Desarrollar la interfaz de consulta visual de documentos de compras y ventas de la aplicación. | 4 | Diego | Hecho |
 | US15 | Consulta visual de documentos comerciales | TSK031 | Display commercial document details | Mostrar el tipo de documento, su estado, los importes y los datos de detalle disponibles en la interfaz. | 3 | Diego | Hecho |
 
----
+#### 5.2.2.4. Development Evidence for Sprint Review
 
-#### 5.2.2.4. Development Evidence for Sprint Review.
+Durante el Sprint 2 se registraron los avances del desarrollo del Frontend Web de BodeGo mediante commits en los repositorios de GitHub. Las contribuciones estuvieron orientadas a implementar las vistas del Dashboard, la gestión de productos y lotes, el catálogo, los conteos físicos y los movimientos de inventario.
 
----
-
-| Repository              | Branch                    | Commit ID | Commit Message                          | Commit Message Body                                                            | Committed on |
-| ----------------------- | ------------------------- | --------- | --------------------------------------- | ------------------------------------------------------------------------------ | ------------ |
-| Danysss-cmd/Proxy_Web_App_Front-end | develop      | a4069a8   | feat: add dashboard       | Implementación del dashboard principal de BodeGo para visualizar información resumida e indicadores generales del sistema. | 05/10/2026   |
-| SirEthan04/Proxy_Web_App_Front-end | develop | 9e1b553   | feat: add lots products | Implementación de la gestión de productos y lotes, permitiendo visualizar y administrar la información asociada al inventario.      | 05/10/2026   |
-| Bleim-154/Proxy_Web_App_Front-end | develop | 5c41ea5   | feat: add catalog and inventory | Implementación del módulo de catálogo e inventario, incluyendo la gestión de categorías, productos y su información relacionada.      | 05/10/2026   |
-| Diego27-16/Proxy_Web_App_Front-end | develop    | 808803e   | add physical count  | Implementación de la funcionalidad de conteos físicos para registrar y comparar las cantidades del inventario físico con las cantidades registradas en el sistema.         | 06/10/2026   |
-| yowuan/Proxy_Web_App_Front-end | develop     | 4b74f3d   | feature: add movementsV2    | Implementación del módulo de movimientos de inventario para registrar y consultar entradas, salidas y ajustes asociados a los lotes.                      | 06/10/2026   |
-
----
+| Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on |
+|---|---|---|---|---|---|
+| Danysss-cmd/Proxy_Web_App_Front-end | develop | `a4069a8` | feat: add dashboard | Implementación del dashboard principal de BodeGo para visualizar información resumida e indicadores generales del sistema. | 05/10/2026 |
+| SirEthan04/Proxy_Web_App_Front-end | develop | `9e1b553` | feat: add lots products | Implementación de la gestión de productos y lotes, permitiendo visualizar y administrar la información asociada al inventario. | 05/10/2026 |
+| Bleim-154/Proxy_Web_App_Front-end | develop | `5c41ea5` | feat: add catalog and inventory | Implementación del módulo de catálogo e inventario, incluyendo la gestión de categorías, productos y su información relacionada. | 05/10/2026 |
+| Diego27-16/Proxy_Web_App_Front-end | develop | `808803e` | add physical count | Implementación de la funcionalidad de conteos físicos para registrar y comparar las cantidades del inventario físico con las cantidades registradas en el sistema. | 06/10/2026 |
+| yowuan/Proxy_Web_App_Front-end | develop | `4b74f3d` | feature: add movementsV2 | Implementación del módulo de movimientos de inventario para registrar y consultar entradas, salidas y ajustes asociados a los lotes. | 06/10/2026 |
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
----
+Durante el Sprint 2 se desarrollaron las principales interfaces del Frontend Web de BodeGo, permitiendo consultar información del inventario y visualizar las operaciones comerciales del negocio.
 
-![Estructura / alertas](recursos/imagenes/loginbodego.jpg)
+Las siguientes evidencias presentan las vistas de movimientos y conteos de inventario, gestión de compras y gestión de ventas.
 
----
+**Movimientos y conteos de inventario**
 
-![Estructura / alertas](recursos/imagenes/dashboardbodego.jpg)
+![Movimientos y conteos de inventario](recursos/imagenes/inventarioFrontAW.jpg)
 
----
+*Interfaz de consulta de movimientos de inventario, con entradas, salidas y conteos físicos.*
 
-![Estructura / alertas](recursos/imagenes/productosbodego.jpg)
+**Gestión de compras**
 
----
+![Gestión de compras](recursos/imagenes/comprasFrontAW.jpg)
 
-![Estructura / movimientos](recursos/imagenes/operacionesbodego.jpg)
+*Interfaz de consulta de compras registradas, mostrando importes y estados de confirmación.*
 
----
+**Gestión de ventas**
 
-![Estructura / lotes](recursos/imagenes/alertasbodego.jpg)
+![Gestión de ventas](recursos/imagenes/ventasFrontAW.jpg)
 
----
-
-![Estructura / productos](recursos/imagenes/reportesbodego.jpg)
-
----
-
-![Estructura / panel](recursos/imagenes/mermasbodego.jpg)
-
----
-
-![Estructura / login](recursos/imagenes/usuariosbodego.jpg)
-
----
+*Interfaz de consulta de ventas registradas, mostrando operaciones confirmadas y sus respectivos importes.*
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 2 no se desarrollaron ni documentaron servicios web, debido a que el objetivo principal del sprint fue la implementación del Frontend Web de BodeGo.
 
-La documentación de los servicios y endpoints correspondientes a la lógica del negocio será desarrollada durante el Sprint 3, cuando se inicie la implementación del Backend.
+La documentación de los servicios y endpoints correspondientes a la lógica del negocio se incorporaría durante el Sprint 3, cuando se iniciara la implementación del Backend mediante ASP.NET Core y C#.
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
 
-Durante el Sprint 2 se realizó el despliegue de la primera versión del Frontend Web de BodeGo utilizando GitHub Pages.
+Durante el Sprint 2 se realizó el despliegue de la primera versión del Frontend Web de BodeGo utilizando **Firebase Hosting**.
 
-El despliegue permitió publicar la aplicación web y verificar el correcto funcionamiento de las principales vistas desarrolladas durante el sprint.
+El despliegue permitió publicar la aplicación web y verificar el acceso a las principales vistas desarrolladas durante el sprint.
 
-Actividades realizadas:
+Las actividades realizadas comprendieron:
 
 1. Integración de los cambios desarrollados en el repositorio del Frontend.
-2. Configuración del despliegue mediante GitHub Pages.
-3. Publicación de la primera versión del Frontend Web.
-4. Verificación de las principales vistas y rutas de la aplicación.
-5. Validación del acceso a la aplicación desde el entorno publicado.
+2. Preparación de la configuración necesaria para la publicación de la aplicación.
+3. Despliegue de la aplicación web mediante Firebase Hosting.
+4. Verificación del acceso a la aplicación publicada.
+5. Revisión del funcionamiento de las vistas disponibles en el entorno desplegado.
 
 **Evidencias del despliegue:**
 
-1. Configuración dentro del Github:
----
-![Imagen de la entrevista](recursos/imagenes/ghn1.jpg)
----
-3. Despliegue exitoso del Frontend (Firebase):
----
-![Imagen de la entrevista](recursos/imagenes/ghn2.jpg)
----
-5. Verificación y autorizacion en el IntellIdea:
- ---
-![Imagen de la entrevista](recursos/imagenes/ghn3.jpg)
----
-7. Aplicación Web publicada.
----
-![Imagen de la entrevista](recursos/imagenes/ghn4.jpg)
----
+**1. Configuración del repositorio y preparación del despliegue**
 
-**Enlace de la aplicación:**  
-Enlace: https://proxy-app-web-a4eca.firebaseapp.com/
+![Configuración del repositorio para el despliegue](recursos/imagenes/ghn1.jpg)
 
-Únicamente funciona por ahora el enlace para iniciar sesión y muestra los datos de los productos  pero no permite cambiar por el momento porque requiere datos de categoría que no se pueden implementar categorías en mockapi.
+**2. Publicación del Frontend mediante Firebase Hosting**
+
+![Despliegue exitoso del Frontend en Firebase](recursos/imagenes/ghn2.jpg)
+
+**3. Verificación del proyecto en el entorno de desarrollo**
+
+![Verificación del proyecto en IntelliJ IDEA](recursos/imagenes/ghn3.jpg)
+
+**4. Aplicación Web publicada**
+
+![Aplicación Web de BodeGo publicada](recursos/imagenes/ghn4.jpg)
+
+**Enlace de la aplicación:**
+
+https://proxy-app-web-a4eca.firebaseapp.com/
+
+En esta versión publicada, el acceso al inicio de sesión y la visualización de los datos de productos se encontraban disponibles. Sin embargo, las operaciones de modificación todavía presentaban limitaciones debido a la dependencia de información de categorías que no se encontraba disponible en la configuración utilizada de MockAPI.
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
----
+Durante el Sprint 2, los integrantes del equipo de BodeGo colaboraron en el desarrollo de las interfaces del Frontend Web, distribuyendo las responsabilidades según los módulos y funcionalidades definidos en el Sprint Planning.
 
-![Estructura / TeamColaborations](recursos/imagenes/TeamColabSprint2.jpg)
+La coordinación del trabajo permitió organizar las contribuciones individuales y mantener un seguimiento de los avances mediante las herramientas utilizadas durante el desarrollo del proyecto.
 
+![Team Collaboration Insights Sprint 2](recursos/imagenes/TeamColabSprint2.jpg)
+
+*Evidencia de la actividad colaborativa del equipo durante el desarrollo del Sprint 2.*
 ---
 
 ## 5.2.3. Sprint 3
@@ -4324,7 +4294,7 @@ El uso de GitHub para organizar ramas, registrar commits y fusionar Pull Request
 
 | |
 |---|
-| ![Entrevista de validación a Jimmy Ruiz](recursos/imagenes/entrevistajimmy.jpg) |
+| ![Entrevista de validación a Jimmy Ruiz](recursos/imagenes/jimmyentrevista.jpg) |
 | **Nombres y apellidos:** Jimmy Ruiz <br> **Edad:** 31 años <br> **Distrito:** San Juan de Lurigancho <br> **Ocupación:** Administrador de minimarket <br><br> **Resumen de la entrevista:** <br><br> Jimmy Ruiz, administrador de un minimarket, participó en la validación de la propuesta de BodeGo mediante la revisión de su Landing Page y las funcionalidades presentadas en el Frontend Web. Identificó que la plataforma permite gestionar y controlar el inventario del negocio, facilitando la administración de productos y contribuyendo a reducir las pérdidas. Destacó especialmente el control de inventario, las alertas de productos próximos a vencer y la gestión de lotes como funcionalidades importantes para mejorar la administración de su negocio.<br><br> Durante la validación del Frontend, señaló que el Dashboard presenta indicadores que facilitan la identificación del estado general del inventario y permiten reconocer rápidamente los productos que necesitan atención. Asimismo, consideró sencilla la búsqueda de artículos mediante la organización por categorías y destacó la claridad de la información sobre cantidades disponibles y fechas de vencimiento en la consulta de lotes. También valoró las alertas de productos próximos a vencer y con bajo stock, así como los registros de auditoría, que permiten realizar un seguimiento de las operaciones y detectar posibles errores en el inventario. Respecto a las recomendaciones y ofertas, consideró que estas funcionalidades facilitan la toma de decisiones y ayudan a promover la venta de productos con baja rotación o próximos a vencer. Finalmente, identificó el control de inventario y las alertas como las funcionalidades de mayor utilidad para su negocio. Como oportunidad de mejora, sugirió incorporar más gráficos y reportes visuales que permitan analizar con mayor detalle las ventas y el movimiento de los productos.<br><br> **URL:** https://drive.google.com/file/d/1Ze3EN4ldmoYwTf3UTgk_Q6S01hDSmllY/view?usp=sharing |
 
 ---
