@@ -3577,7 +3577,7 @@ En la siguiente tabla se presentan los **10 commits más recientes de Danysss-cm
 
 **EVIDENCIA:**
 
-![Historial de commits del Backend de BodeGo](recursos/imagenes/backcommits4AW.jpg)
+![Historial de commits del Backend de BodeGo](recursos/imagenes/sprint4commitsAPP.jpg)
 
 ---
 
@@ -4208,19 +4208,19 @@ Durante el Sprint 4, el trabajo del Backend se concentró en la implementación 
 
 **Insights**
 
-![Estructura / Backend Insight Sprint 4](recursos/imagenes/insightsBack4AW.jpg)
+![Estructura / Backend Insight Sprint 4](recursos/imagenes/sprint4insightsAPP.jpg)
 
 *Estadísticas de actividad del repositorio del Backend en GitHub Insights, utilizadas para observar la evolución de las contribuciones y los cambios integrados.*
 
 **Contributors**
 
-![Estructura / Backend Contributors Sprint 4](recursos/imagenes/contributorsBack4AW.jpg)
+![Estructura / Backend Contributors Sprint 4](recursos/imagenes/sprint4contributorsAPP.jpg)
 
 *Vista de Contributors del repositorio del Backend, que permite identificar la participación registrada de los autores y su evolución en GitHub.*
 
 **Commits**
 
-![Estructura / Backend Commits Sprint 4](recursos/imagenes/backcommits4AW.jpg)
+![Estructura / Backend Commits Sprint 4](recursos/imagenes/sprint4commitsAPP.jpg)
 
 *Historial de commits de la rama `develop` del Backend, con los cambios de Reporting, documentación y configuración de Scalar incluidos en las evidencias de desarrollo del Sprint 4.*
 
